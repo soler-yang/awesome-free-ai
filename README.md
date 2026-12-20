@@ -29,7 +29,7 @@ AWESOME FREE AI                           2026-12-20
  24  Coding agents and IDEs                    $0.00
  18  Image generation                          $0.00
  13  Video generation                          $0.00
- 18  Audio                                     $0.00
+ 19  Audio                                     $0.00
  15  Embeddings and RAG                        $0.00
   6  GPUs and notebooks                        $0.00
   7  Credit programs                           $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-20
   6  Host AI apps                              $0.00
   7  Gateways and routers                      $0.00
 ----------------------------------------------------
-253  services, each with a source
-245  verified by a person
+254  services, each with a source
+246  verified by a person
 TOTAL                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Search it on the website
 
-The [website](https://awesome-free-ai.yanstd.dev/) has all 253 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
+The [website](https://awesome-free-ai.yanstd.dev/) has all 254 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Searching the Awesome Free AI website for video, then opening the coding agents category" width="100%"></a>
 
@@ -298,11 +298,12 @@ Daily or monthly free video credits, one-time trials, and open models. 13 servic
 
 ## Audio
 
-Text-to-speech, speech-to-text, voice and music. 18 services. 18 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/audio/).
+Text-to-speech, speech-to-text, voice and music. 19 services. 19 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | Service | What's free | Limits | Needs | Checked |
 | --- | --- | --- | --- | --- |
 | [AssemblyAI](https://awesome-free-ai.yanstd.dev/s/assemblyai/) | Speech-to-text and audio-intelligence API with a free trial, then pay-as-you-go. | Not published; free trial then pay-as-you-go | not stated | 2026-12-18 |
+| [Audio Visualizer Online — Local Audio Transcriber](https://awesome-free-ai.yanstd.dev/s/audio-visualizer-online-transcriber/) | Browser-local Whisper transcription to TXT, SRT, VTT and LRC; only optional Live Dictation uses the browser's speech service. | Not published; no file or minute cap stated | no signup | 2026-12-20 |
 | [Cartesia](https://awesome-free-ai.yanstd.dev/s/cartesia/) | Free plan includes 20K credits/month plus $1/month in prepaid agent credit. | 20K credits/month; $1 prepaid agent credit/month | not stated | 2026-12-18 |
 | [Chatterbox TTS](https://awesome-free-ai.yanstd.dev/s/chatterbox/) | Open-source multilingual TTS with a low-latency Turbo variant. | not published |  | 2026-12-16 |
 | [Deepgram](https://awesome-free-ai.yanstd.dev/s/deepgram/) | New accounts get $200 in free credit with no card; the credit does not expire. | $200 one-time credit; no card; does not expire | no card | 2026-12-18 |

@@ -6,15 +6,15 @@
   "updated": "2026-12-20",
   "bot_checked_at": "2026-12-20T06:17:34.996Z",
   "counts": {
-    "total": 253,
-    "verified": 245,
+    "total": 254,
+    "verified": 246,
     "by_category": {
       "llm-api": 91,
       "chat": 18,
       "coding": 24,
       "image": 18,
       "video": 13,
-      "audio": 18,
+      "audio": 19,
       "embeddings-rag": 15,
       "gpu-notebooks": 6,
       "credits": 7,
@@ -7615,6 +7615,66 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-20T06:16:25.106Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/assemblyai/"
+    },
+    {
+      "id": "audio-visualizer-online-transcriber",
+      "name": "Audio Visualizer Online — Local Audio Transcriber",
+      "category": "audio",
+      "url": "https://audiovisualizeronline.com/audio-transcriber",
+      "summary": "Browser-local Whisper transcription to TXT, SRT, VTT and LRC; only optional Live Dictation uses the browser's speech service.",
+      "free_type": "permanent",
+      "limits": "Not published; no file or minute cap stated",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": "File and Record Mic audio stay in the browser; optional Live Dictation may send mic audio to the browser vendor.",
+      "tags": [
+        "speech-to-text",
+        "whisper",
+        "local",
+        "srt"
+      ],
+      "affiliation": "none",
+      "notes": "Maintainer disclosure — submitted by the tool author. File and Record Mic transcription runs locally; Live Dictation is the only path that may send audio to the browser vendor.",
+      "watch": {
+        "url": "https://audiovisualizeronline.com/audio-transcriber",
+        "contains": [
+          "100% Local Whisper AI",
+          "Zero Upload"
+        ]
+      },
+      "status": "active",
+      "last_verified": "2026-12-20",
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://audiovisualizeronline.com/audio-transcriber",
+          "quote": "100% Local Whisper AI Zero Upload · No Login · Export TXT/SRT/VTT/LRC",
+          "note": "Tool page header confirming free local browser Whisper transcription with zero upload and no login.",
+          "checked": "2026-12-20"
+        },
+        {
+          "url": "https://audiovisualizeronline.com/privacy",
+          "quote": "Audio Visualizer Online itself never receives, proxies, or stores that microphone audio.",
+          "note": "Privacy policy on the optional Live Dictation path.",
+          "checked": "2026-12-20"
+        },
+        {
+          "url": "https://audiovisualizeronline.com/privacy",
+          "quote": "which some browsers (such as Chrome or Safari) route through your browser vendor",
+          "note": "The policy says Live Dictation can go through the browser vendor's speech service.",
+          "checked": "2026-12-20"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/audio-visualizer-online-transcriber/"
     },
     {
       "id": "cartesia",
