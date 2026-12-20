@@ -1,0 +1,43 @@
+id: images-upscale
+name: Images Upscale
+category: image
+url: https://www.images-upscale.com/en/image-upscaler
+summary: Browser AI image upscaler and enhancer with 2 free daily credits and no account required.
+summary_i18n:
+  zh-CN: 在线 AI 图片放大与修复工具，无需注册每日提供 2 个免费积分且无水印。
+free_type: permanent
+limits: 2 free credits per day (2x upscale = 1 credit, 4x upscale = 2 credits; up to 25 MB per file)
+access:
+  - web
+requires:
+  account: false
+  credit_card: false
+  phone: false
+models:
+  - Real-ESRGAN
+  - SeedVR2
+  - BiRefNet v2
+tags:
+  - image-upscaler
+  - photo-enhancer
+  - unblur
+  - transparent-png
+tos: ok
+affiliation: none
+watch:
+  url: https://www.images-upscale.com/en/image-upscaler-pricing
+  contains:
+    - Free
+status: unverified
+last_verified: null
+added: '2026-12-18'
+notes: Preserves 32-bit RGBA PNG transparency during 2x/4x GPU super-resolution; also includes 100% free local browser image utilities (lossless 300/600 DPI header writer, compressor, splitter).
+evidence:
+  - url: https://www.images-upscale.com/llms.txt
+    quote: Every visitor receives 2 free credits per day directly in the browser with no account sign-up and zero watermarks.
+    note: Official machine-readable specification and free-tier terms.
+    checked: '2026-12-18'
+  - url: https://www.images-upscale.com/en/image-upscaler-pricing
+    quote: 2 free credits every day
+    note: Official pricing page confirming daily renewing free browser credits without subscription.
+    checked: '2026-12-18'

@@ -1,0 +1,35 @@
+id: a7s-builder
+name: A7s Builder
+category: coding
+url: https://builder.a7s.ai/
+summary: MIT-licensed open-source full-stack AI app builder and Cloudflare Workers starter; bring your own coding agent and model keys.
+summary_i18n:
+  zh-CN: MIT 开源全栈 AI 应用生成器与 Cloudflare Workers SaaS 脚手架，搭配自有编程智能体与模型密钥免费使用。
+free_type: open-source
+limits: null
+access:
+  - cli
+  - self-host
+commercial_use: true
+open_source:
+  license: MIT
+  repo: https://github.com/A7s-AI/a7s-builder
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-19'
+evidence:
+  - url: https://github.com/A7s-AI/a7s-builder/blob/main/LICENSE
+    quote: "MIT License"
+    note: MIT open-source license allowing free commercial and non-commercial use.
+    checked: '2026-12-19'
+  - url: https://builder.a7s.ai/start.md
+    quote: "Self-Contained Encyclopedic Agent Build & Launch Guide"
+    note: Official agent build guide for local preview and Cloudflare Workers deployment.
+    checked: '2026-12-19'
+  - url: https://builder.a7s.ai/
+    quote: "A7s Builder · From a wish to a working AI product"
+    note: Official A7s Builder overview and login-free interactive product demos.
+    checked: '2026-12-19'
+notes: Source code and local preview are free under the MIT license. Third-party Cloudflare hosting, AI model API, and payment processor fees apply separately based on the providers you choose.

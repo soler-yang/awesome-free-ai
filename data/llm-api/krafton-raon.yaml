@@ -1,0 +1,31 @@
+id: krafton-raon
+name: KRAFTON Raon
+category: llm-api
+url: https://raon.krafton.ai/en/
+summary: KRAFTON's Raon LLM API is free for a limited time; SDKs, docs and a playground are included.
+summary_i18n:
+  id: API LLM Raon dari KRAFTON gratis sementara; termasuk SDK, dokumentasi, dan playground.
+free_type: trial
+limits: Not published; free for a limited time; per-user token/request limits may apply
+access:
+- api
+- web
+requires:
+  account: true
+  credit_card: null
+  phone: null
+affiliation: none
+tos: caution
+notes: Model weights are Apache-2.0, but API access is separate and time-limited. Commercial API terms not checked.
+watch:
+  url: https://raon.krafton.ai/en/
+  contains:
+  - free for a limited time
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://raon.krafton.ai/en/
+  quote: API access is currently free for a limited time.
+  checked: '2026-12-18'

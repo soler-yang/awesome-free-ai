@@ -1,0 +1,31 @@
+id: ai-horde
+name: AI Horde
+category: llm-api
+url: https://aihorde.net/
+summary: Community-run, open-source text and image generation API that volunteers serve for free.
+summary_i18n:
+  id: API teks dan gambar open-source yang dijalankan sukarelawan secara gratis.
+free_type: permanent
+limits: null
+access:
+- api
+- web
+requires:
+  account: true
+  credit_card: null
+  phone: null
+affiliation: none
+tos: ok
+notes: Open source and community-run; native REST API, not OpenAI-style. Queue priority depends on worker availability; no rate limit is published.
+watch:
+  url: https://aihorde.net/
+  contains:
+  - for free
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://aihorde.net/
+  quote: Volunteers share their computers so anyone can make images and text here, for free.
+  checked: '2026-12-18'

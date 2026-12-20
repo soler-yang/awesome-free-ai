@@ -27,11 +27,27 @@
       "status": "active"
     },
     {
+      "id": "api-airforce",
+      "name": "API Airforce",
+      "ninerouterx_id": "api-airforce",
+      "signup_url": "https://api.airforce/",
+      "limits": "1 request/min, 1,000 requests/day",
+      "status": "active"
+    },
+    {
       "id": "baseten",
       "name": "Baseten",
       "ninerouterx_id": "baseten",
       "signup_url": "https://app.baseten.co",
       "limits": null,
+      "status": "active"
+    },
+    {
+      "id": "bazaarlink",
+      "name": "BazaarLink",
+      "ninerouterx_id": "bazaarlink",
+      "signup_url": "https://bazaarlink.ai/free",
+      "limits": "10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models; 2 concurrent",
       "status": "active"
     },
     {
@@ -56,6 +72,14 @@
       "ninerouterx_id": "cohere",
       "signup_url": "https://dashboard.cohere.com/api-keys",
       "limits": "1,000 API calls/month",
+      "status": "active"
+    },
+    {
+      "id": "freepi",
+      "name": "Freepi",
+      "ninerouterx_id": "freepi",
+      "signup_url": "https://freepi.ai/?ref=5rzftnzg",
+      "limits": "Daily free allowance, amount not published; up to 4 concurrent sessions; DeepSeek V4.1 Flash uncounted (limited time)",
       "status": "active"
     },
     {
@@ -91,6 +115,14 @@
       "status": "active"
     },
     {
+      "id": "kiosapi",
+      "name": "KiosAPI",
+      "ninerouterx_id": "kiosapi",
+      "signup_url": "https://kiosapi.id",
+      "limits": "50 requests/day per account (reset 07:00 WIB); 5 requests/min; max output ~2048 tokens and ~24k input characters per request",
+      "status": "active"
+    },
+    {
       "id": "modelscope",
       "name": "ModelScope API-Inference",
       "ninerouterx_id": "modelscope",
@@ -104,6 +136,14 @@
       "ninerouterx_id": "nebius",
       "signup_url": "https://tokenfactory.nebius.com",
       "limits": "$25 in AI Cloud credits via the AI Builder Program",
+      "status": "active"
+    },
+    {
+      "id": "novita",
+      "name": "Novita AI",
+      "ninerouterx_id": "novita",
+      "signup_url": "https://novita.ai",
+      "limits": "Trial credits when eligible; no free amount published",
       "status": "active"
     },
     {
@@ -151,7 +191,7 @@
       "name": "SambaNova Cloud",
       "ninerouterx_id": "sambanova",
       "signup_url": "https://cloud.sambanova.ai",
-      "limits": "20 RPM, 20 RPD, 200K TPD per model (Free Tier)",
+      "limits": "60 RPM, 12,000 RPD per model (Free Tier)",
       "status": "active"
     },
     {
@@ -201,30 +241,6 @@
       "signup_url": "https://open.bigmodel.cn/usercenter/apikeys",
       "limits": "GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache",
       "status": "active"
-    },
-    {
-      "id": "meta-llama-api",
-      "name": "Meta Model API",
-      "ninerouterx_id": "meta-llama",
-      "signup_url": "https://dev.meta.ai",
-      "limits": null,
-      "status": "unverified"
-    },
-    {
-      "id": "novita",
-      "name": "Novita AI",
-      "ninerouterx_id": "novita",
-      "signup_url": "https://novita.ai",
-      "limits": null,
-      "status": "unverified"
-    },
-    {
-      "id": "xiaomi-mimo",
-      "name": "Xiaomi MiMo Platform",
-      "ninerouterx_id": "xiaomi-mimo-token-plan",
-      "signup_url": "https://platform.xiaomimimo.com",
-      "limits": null,
-      "status": "unverified"
     }
   ]
 }

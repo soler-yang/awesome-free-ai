@@ -1,0 +1,33 @@
+id: ocr-space
+name: OCR.Space
+category: agents
+url: https://ocr.space/
+summary: Free OCR API key with 500 requests per day per IP address.
+summary_i18n:
+  id: 'API OCR gratis: 500 permintaan/hari per alamat IP.'
+free_type: permanent
+limits: 500 requests/day per IP; 1 MB file; 3 PDF pages
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+affiliation: none
+tos: ok
+notes: Free tier uses shared servers. The API key is free; file and PDF-page caps are from the plan table.
+watch:
+  url: https://ocr.space/ocrapi
+  contains:
+  - 500 requests per day per IP address
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://ocr.space/ocrapi
+  quote: Get your free API key
+  checked: '2026-12-18'
+- url: https://ocr.space/ocrapi
+  quote: 500 requests per day per IP address
+  checked: '2026-12-18'

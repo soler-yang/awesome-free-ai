@@ -1,0 +1,30 @@
+id: apify
+name: Apify
+category: agents
+url: https://apify.com/
+summary: Free plan includes $5 of usage each month with no credit card required.
+summary_i18n:
+  id: 'Paket gratis: pemakaian $5/bulan tanpa kartu kredit.'
+free_type: credits
+limits: $5 usage/month, renews monthly
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+affiliation: none
+tos: ok
+notes: Monthly usage credit covers compute and storage on the Apify platform.
+watch:
+  url: https://apify.com/pricing
+  contains:
+  - $5 free usage, renews monthly
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://apify.com/pricing
+  quote: $5 free usage, renews monthly
+  checked: '2026-12-18'

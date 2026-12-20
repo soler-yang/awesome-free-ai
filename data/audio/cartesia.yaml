@@ -1,0 +1,31 @@
+id: cartesia
+name: Cartesia
+category: audio
+url: https://cartesia.ai/
+summary: Free plan includes 20K credits/month plus $1/month in prepaid agent credit.
+summary_i18n:
+  id: 'Paket gratis: 20 ribu kredit/bulan plus kredit agen prabayar $1/bulan.'
+free_type: credits
+limits: 20K credits/month; $1 prepaid agent credit/month
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+affiliation: none
+tos: ok
+notes: Credits renew monthly. Commercial use needs a paid plan, from $5 a month.
+watch:
+  url: https://cartesia.ai/pricing
+  contains:
+  - 20K credits / month
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://cartesia.ai/pricing
+  quote: 20K credits / month
+  checked: '2026-12-18'
+commercial_use: false

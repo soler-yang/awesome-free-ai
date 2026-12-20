@@ -1,0 +1,35 @@
+id: dahl-inference
+name: Dahl Inference
+category: llm-api
+url: https://inference.dahl.global/
+summary: First 100 million tokens are free, no card required; then usage is paid.
+summary_i18n:
+  id: 100 juta token pertama gratis tanpa kartu; setelah itu berbayar.
+free_type: trial
+limits: 100M tokens one-time; no card
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://inference.dahl.global/v1
+  keyless: false
+  models_endpoint_public: false
+affiliation: none
+tos: ok
+notes: One-time token grant, not recurring. Pricing after the first 100M tokens is paid.
+watch:
+  url: https://inference.dahl.global/
+  contains:
+  - First 100 million tokens free
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://inference.dahl.global/
+  quote: First 100 million tokens free
+  checked: '2026-12-18'

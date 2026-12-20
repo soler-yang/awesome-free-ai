@@ -1,0 +1,33 @@
+id: upstash-vector
+name: Upstash Vector
+category: embeddings-rag
+url: https://upstash.com/vector
+summary: Free vector database with 10K daily query/update commands and one database.
+summary_i18n:
+  id: 'Vector database gratis: 10 ribu query/update harian dan satu database.'
+free_type: permanent
+limits: 10K query/update per day; 1 free DB
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+affiliation: none
+tos: ok
+notes: Free DB also caps at 200M vectors x dimensions, 1,536 dims, 100 namespaces and 1GB of data plus metadata.
+watch:
+  url: https://upstash.com/pricing/vector
+  contains:
+  - Daily Query/Update Limit 10K
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://upstash.com/pricing/vector
+  quote: Daily Query/Update Limit 10K
+  checked: '2026-12-18'
+- url: https://upstash.com/pricing/vector
+  quote: 1 Free DB
+  checked: '2026-12-18'

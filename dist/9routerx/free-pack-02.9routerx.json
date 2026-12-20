@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "links": [
+    {
+      "prov": "openai-compatible-chat-dahl-inference",
+      "url": "https://inference.dahl.global/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "dahl-inference",
+      "name": "Dahl Inference",
+      "note": "First 100 million tokens are free, no card required; then usage is paid. Limits: 100M tokens one-time; no card. Signup: https://inference.dahl.global/",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-free-ai",
+      "url": "https://api.free.ai/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "free-ai",
+      "name": "Free.ai",
+      "note": "OpenAI-compatible API with a free daily token pool on self-hosted models. Limits: Free: 30K tokens/day; monthly request cap depends on plan. Signup: https://free.ai",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-freeinference",
+      "url": "https://freeinference.org/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "freeinference",
+      "name": "FreeInference",
+      "note": "OpenAI- and Anthropic-compatible API free for research and education, no card required. Limits: Not published; generous quota for research and prototyping. Signup: https://freeinference.org/",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-gonka-broker",
+      "url": "https://proxy.gonkabroker.com/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "gonka-broker",
+      "name": "Gonka Broker",
+      "note": "Monthly free tier of at least 1M tokens across open models, renewed each calendar month. Limits: At least 1M tokens/month, renewed monthly. Signup: https://app.gonkabroker.com/signup",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-grexlabs",
+      "url": "https://www.grexlabs.in/api/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "grexlabs",
+      "name": "GrexLabs",
+      "note": "Keyless OpenAI-compatible gateway with free :free models and daily request caps. Limits: keyless 100 requests/day (60/min, 20/10s); free API key 1,000/day. Signup: https://www.grexlabs.in/signup",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-xfyun-spark",
+      "url": "https://spark-api-open.xf-yun.com/v1/",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "xfyun-spark",
+      "name": "iFlytek Spark",
+      "note": "Free quota for iFlytek Spark's OpenAI-compatible HTTP API, with Spark Lite free. Limits: Spark Lite free; free quota for other models must be claimed; amount not published. Signup: https://www.xfyun.c",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-inpherio",
+      "url": "https://inpherio.co.uk/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "inpherio",
+      "name": "Inpherio",
+      "note": "UK marketplace with free calls on marketplace models badged Free, under hourly and daily caps. Limits: 25 free calls/day total; up to 20 calls/hour per free model. Signup: https://inpherio.co.uk/regis",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-kado",
+      "url": "https://api.kado.so/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "kado",
+      "name": "Kado",
+      "note": "Permanent free LLM gateway with a daily request and token cap and no paid tier. Limits: 60 req/min burst; 1,000 requests or 2M effective tokens per UTC day. Signup: https://kado.so",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    }
+  ]
+}

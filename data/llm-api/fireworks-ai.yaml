@@ -1,0 +1,30 @@
+id: fireworks-ai
+name: Fireworks AI
+category: llm-api
+url: https://fireworks.ai/
+summary: New accounts get a one-time $1 starter credit; a payment method is needed after it runs out.
+summary_i18n:
+  id: Akun baru dapat kredit awal $1 sekali; butuh metode pembayaran setelah habis.
+free_type: trial
+limits: $1 one-time starter credit
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+affiliation: none
+tos: ok
+notes: One-time trial, not recurring. The account is suspended when the credit is gone unless a payment method is added.
+watch:
+  url: https://docs.fireworks.ai/faq-new/billing-pricing/what-happens-when-i-finish-my-1-dollar-credit
+  contains:
+  - $1 starter credit
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://docs.fireworks.ai/faq-new/billing-pricing/what-happens-when-i-finish-my-1-dollar-credit
+  quote: $1 starter credit
+  checked: '2026-12-18'

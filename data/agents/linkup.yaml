@@ -1,0 +1,30 @@
+id: linkup
+name: Linkup
+category: agents
+url: https://www.linkup.so/
+summary: 4,000 free search queries for new users.
+summary_i18n:
+  id: 4.000 kueri pencarian gratis untuk pengguna baru.
+free_type: trial
+limits: 4,000 free queries
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+affiliation: none
+tos: ok
+notes: One-time query allowance; renewal is not confirmed.
+watch:
+  url: https://www.linkup.so/pricing
+  contains:
+  - Run 4,000 queries for free.
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://www.linkup.so/pricing
+  quote: Run 4,000 queries for free.
+  checked: '2026-12-18'

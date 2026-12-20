@@ -1,0 +1,30 @@
+id: tavily
+name: Tavily
+category: agents
+url: https://tavily.com/
+summary: Free Researcher plan includes 1,000 API credits per month with no credit card.
+summary_i18n:
+  id: 'Paket Researcher gratis: 1.000 kredit API/bulan tanpa kartu kredit.'
+free_type: credits
+limits: 1,000 API credits/month; no card
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+affiliation: none
+tos: ok
+notes: Credits renew monthly on the free plan. A 100k-credit startup offer is separate.
+watch:
+  url: https://tavily.com/pricing
+  contains:
+  - 1,000 API credits / month
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://tavily.com/pricing
+  quote: 1,000 API credits / month
+  checked: '2026-12-18'

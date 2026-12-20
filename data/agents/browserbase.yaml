@@ -1,0 +1,34 @@
+id: browserbase
+name: Browserbase
+category: agents
+url: https://www.browserbase.com/
+signup_url: https://www.browserbase.com/sign-up
+summary: Free plan includes three concurrent browsers, one browser hour and 1,000 search plus 1,000 fetch calls.
+summary_i18n:
+  id: 'Paket gratis: tiga browser bersamaan, satu jam browser, dan 1.000 panggilan search/fetch.'
+free_type: permanent
+limits: 3 concurrent browsers; 1 browser hour; 3 agent runs; 1,000 search + 1,000 fetch calls; 15 min/session
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+affiliation: none
+tos: ok
+notes: Free plan also includes $5 in model tokens and regular browser sizes. Sessions cap at 15 minutes.
+watch:
+  url: https://www.browserbase.com/pricing
+  contains:
+  - 1 browser hour
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://www.browserbase.com/pricing
+  quote: 3 concurrent browsers
+  checked: '2026-12-18'
+- url: https://www.browserbase.com/pricing
+  quote: 1 browser hour
+  checked: '2026-12-18'

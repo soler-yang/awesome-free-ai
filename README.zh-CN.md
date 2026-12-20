@@ -10,36 +10,36 @@
 一份清单收录所有免费 AI 服务：免费大模型 API、AI 聊天应用、编程智能体、图像/视频/音频生成工具、免费 GPU 与赠金计划。每个条目都写明免费内容、限制条件、来源链接以及最近核验日期。
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Services](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyanstd888%2Fawesome-free-ai%2Fmain%2Fdist%2Fbadges%2Fservices.json&style=flat-square)](https://yanstd888.github.io/awesome-free-ai/)
-[![Verified](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyanstd888%2Fawesome-free-ai%2Fmain%2Fdist%2Fbadges%2Fverified.json&style=flat-square)](https://yanstd888.github.io/awesome-free-ai/methodology/)
+[![Services](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyanstd888%2Fawesome-free-ai%2Fmain%2Fdist%2Fbadges%2Fservices.json&style=flat-square)](https://awesome-free-ai.yanstd.dev/)
+[![Verified](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyanstd888%2Fawesome-free-ai%2Fmain%2Fdist%2Fbadges%2Fverified.json&style=flat-square)](https://awesome-free-ai.yanstd.dev/methodology/)
 [![Last bot check](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyanstd888%2Fawesome-free-ai%2Fmain%2Fdist%2Fbadges%2Fchecked.json&style=flat-square)](https://github.com/yanstd888/awesome-free-ai/actions/workflows/health-check.yml)
 [![Telegram](https://img.shields.io/badge/telegram-%40aiclub__id-4B37D1?style=flat-square&logo=telegram&logoColor=white)](https://t.me/aiclub_id)
 
-**[网站](https://yanstd888.github.io/awesome-free-ai/)** | [JSON 数据](dist/free-ai.json) | [llms.txt](dist/llms.txt) | [9RouterX 导入](dist/9routerx/) | [Telegram 每周更新](https://t.me/aiclub_id)
+**[网站](https://awesome-free-ai.yanstd.dev/)** | [JSON 数据](dist/free-ai.json) | [llms.txt](dist/llms.txt) | [9RouterX 导入](dist/9routerx/) | [Telegram 每周更新](https://t.me/aiclub_id)
 
 <sub>语言: <a href="README.md">English</a>, <a href="README.id.md">Bahasa Indonesia</a>, <b>中文</b></sub>
 
 ## 收据
 
 ```text
-AWESOME FREE AI                           2026-12-16
+AWESOME FREE AI                           2026-12-20
 ----------------------------------------------------
- 36  LLM APIs                                  $0.00
- 15  Chat apps                                 $0.00
- 20  Coding agents and IDEs                    $0.00
- 14  Image generation                          $0.00
- 12  Video generation                          $0.00
- 11  Audio                                     $0.00
- 10  Embeddings and RAG                        $0.00
+ 91  LLM APIs                                  $0.00
+ 18  Chat apps                                 $0.00
+ 24  Coding agents and IDEs                    $0.00
+ 18  Image generation                          $0.00
+ 13  Video generation                          $0.00
+ 18  Audio                                     $0.00
+ 15  Embeddings and RAG                        $0.00
   6  GPUs and notebooks                        $0.00
-  6  Credit programs                           $0.00
- 10  Run models locally                        $0.00
-  6  Agents and automation                     $0.00
+  7  Credit programs                           $0.00
+ 11  Run models locally                        $0.00
+ 19  Agents and automation                     $0.00
   6  Host AI apps                              $0.00
-  6  Gateways and routers                      $0.00
+  7  Gateways and routers                      $0.00
 ----------------------------------------------------
-158  项服务，均有来源
-151  已人工核验
+253  项服务，均有来源
+245  已人工核验
 合计                                             $0.00
 ```
 
@@ -47,9 +47,13 @@ AWESOME FREE AI                           2026-12-16
 
 ## 在网站上搜索
 
-[网站](https://yanstd888.github.io/awesome-free-ai/)把全部 158 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://awesome-free-ai.yanstd.dev/)把全部 253 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
-<a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
+<a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
+
+## 在你的 AI agent 中使用
+
+`awesome-free-ai` CLI 和 MCP server 可从终端或 MCP 客户端搜索此目录。运行 `npx awesome-free-ai search "video"`，或在 Claude Desktop、Cursor 等客户端中把 `npx awesome-free-ai mcp` 注册为 stdio MCP server。
 
 ## 快速推荐
 
@@ -57,12 +61,11 @@ AWESOME FREE AI                           2026-12-16
 
 | 需求 | 推荐 | 理由 |
 | --- | --- | --- |
-| 免费大模型 API | [Google AI Studio (Gemini API)](https://yanstd888.github.io/awesome-free-ai/s/google-ai-studio/) | Gemini Flash 每日免费请求 |
-| 最快的免费 API | [Groq](https://yanstd888.github.io/awesome-free-ai/s/groq/) | LPU 推理与每日免费额度 |
-| 图像生成 | [Gemini image generation](https://yanstd888.github.io/awesome-free-ai/s/gemini-image/) | 在免费 Gemini 应用中生成和编辑图像 |
-| 视频生成 | [Kling AI](https://yanstd888.github.io/awesome-free-ai/s/kling/) | 每日免费额度生成短片 |
-| 文本转语音 | [ElevenLabs](https://yanstd888.github.io/awesome-free-ai/s/elevenlabs/) | 个人项目每月免费额度 |
-| 免费 GPU | [Kaggle Notebooks](https://yanstd888.github.io/awesome-free-ai/s/kaggle-notebooks/) | 稳定的每周 GPU 配额 |
+| 免费大模型 API | [Google AI Studio (Gemini API)](https://awesome-free-ai.yanstd.dev/s/google-ai-studio/) | Gemini Flash 每日免费请求 |
+| 最快的免费 API | [Groq](https://awesome-free-ai.yanstd.dev/s/groq/) | LPU 推理与每日免费额度 |
+| 视频生成 | [Kling AI](https://awesome-free-ai.yanstd.dev/s/kling/) | 每日免费额度生成短片 |
+| 文本转语音 | [ElevenLabs](https://awesome-free-ai.yanstd.dev/s/elevenlabs/) | 个人项目每月免费额度 |
+| 免费 GPU | [Kaggle Notebooks](https://awesome-free-ai.yanstd.dev/s/kaggle-notebooks/) | 稳定的每周 GPU 配额 |
 
 ## 每个条目如何核验
 
@@ -70,11 +73,11 @@ AWESOME FREE AI                           2026-12-16
 2. **机器人每日检查。** 每天访问每项服务和每个无需密钥的 API。连续三次失败即标记为不可用，并为维护者创建 issue。
 3. **人工复核条款。** 至少每 60 天一次，超期的条目显示为未核验。
 
-[完整方法说明](https://yanstd888.github.io/awesome-free-ai/methodology/)
+[完整方法说明](https://awesome-free-ai.yanstd.dev/methodology/)
 
 ## 用一个端点调用所有免费 API
 
-免费额度总会用完。[9RouterX](https://github.com/yanstd888/9routerx) 是本列表同一团队开发的开源网关，把免费大模型 API 放在一个兼容 OpenAI 的端点后面，某个提供商额度用完时自动切换。下方有 28 个 API 已内置，其余可从 [`dist/9routerx/`](dist/9routerx/) 导入。
+免费额度总会用完。[9RouterX](https://github.com/yanstd888/9routerx) 是本列表同一团队开发的开源网关，把免费大模型 API 放在一个兼容 OpenAI 的端点后面，某个提供商额度用完时自动切换。下方有 30 个 API 已内置，其余可从 [`dist/9routerx/`](dist/9routerx/) 导入。
 
 ```bash
 npm install -g 9routerx && 9routerx
@@ -86,276 +89,371 @@ npm install -g 9routerx && 9routerx
 
 ## 大模型 API
 
-提供免费额度、免费模型或注册赠金的 API。大多兼容 OpenAI。 36 项服务，28 项已内置于 9RouterX，33 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
+提供免费额度、免费模型或注册赠金的 API。大多兼容 OpenAI。 91 项服务，30 项已内置于 9RouterX，90 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/llm-api/).
 
 | 服务 | 免费内容 | 限制 | 要求 | API | 9RouterX | 核验 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [AI21 Studio](https://yanstd888.github.io/awesome-free-ai/s/ai21/) | AI21 基础模型提供免费试用额度，无需信用卡。 | $10 credit, valid for 7 days | 无需银行卡 |  | 已内置 | 2026-12-16 |
-| [Aion Labs](https://yanstd888.github.io/awesome-free-ai/s/aion-labs/) | 免费套餐每日提供额度，可用于 API、Agent 任务和浏览器对话。 | 15 RPM, 20K tokens/minute, 20K tokens/day | 需银行卡 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [Alibaba Cloud Model Studio](https://yanstd888.github.io/awesome-free-ai/s/alibaba-model-studio/) | 新账户可获得每个 Qwen 模型的免费 token 配额。 | 1M tokens per model, valid 90 days | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [AnyAPI](https://yanstd888.github.io/awesome-free-ai/s/anyapi/) | 统一 API 网关，免费套餐每天 100K token。 | Free: 100K AnyTokens/day; all free models | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-16 |
-| [AxForge](https://yanstd888.github.io/awesome-free-ai/s/axforge/) | 每月免费 token 额度，适用于托管在欧盟的开源对话模型。 | 3M free tokens every 30 days, shared across 10 models | 需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-16 |
-| [Baseten](https://yanstd888.github.io/awesome-free-ai/s/baseten/) | 新工作区可获得测试和部署额度；没有永久免费套餐。 | 未公布 | 未说明 |  | 已内置 | 2026-12-16 |
-| [Cerebras Inference](https://yanstd888.github.io/awesome-free-ai/s/cerebras/) | 推理 API，提供 5 美元试用额度，并按 token 限速。 | Free Trial, 1M tokens/day per model; 5-15 RPM, 30K TPM | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [Cloudflare Workers AI](https://yanstd888.github.io/awesome-free-ai/s/cloudflare-workers-ai/) | Workers AI 每天提供免费 neuron 额度，用于文本、图像和语音模型。 | 10,000 Neurons/day | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [Cohere](https://yanstd888.github.io/awesome-free-ai/s/cohere/) | Command、Embed 和 Rerank 模型提供试用 API 密钥。 | 1,000 API calls/month | 未说明 | 自有格式 | 已内置 | 2026-12-16 |
-| [Free.ai](https://yanstd888.github.io/awesome-free-ai/s/free-ai/) | 兼容 OpenAI 的 API，自托管模型每天提供免费 token 池。 | Free: 30K tokens/day; monthly request cap depends on plan | 未说明 | OpenAI 格式 | 导入文件 | 2026-12-16 |
-| [Gonka Broker](https://yanstd888.github.io/awesome-free-ai/s/gonka-broker/) | 每月免费套餐，跨开源模型至少 100 万 token，按自然月更新。 | At least 1M tokens/month, renewed monthly | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-16 |
-| [Google AI Studio (Gemini API)](https://yanstd888.github.io/awesome-free-ai/s/google-ai-studio/) | 多个 Gemini 模型提供免费套餐；输入和输出 token 免费，但有按模型的速度限制。 | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [Groq](https://yanstd888.github.io/awesome-free-ai/s/groq/) | 面向开源模型的免费套餐，提供高速 LPU 推理。 | Per-model RPM/RPD/TPM/TPD caps; see the Free Plan Limits table | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [Inference.net](https://yanstd888.github.io/awesome-free-ai/s/inference-net/) | Pay-as-you-go open-model API; an optional phone-verification credit and a $5 welcome credit on first payment. | Phone-verification credit (conditional, amount not published); $5 welcome credit on first eligible payment | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [Inpherio](https://yanstd888.github.io/awesome-free-ai/s/inpherio/) | 英国模型市场，标注 Free 的模型可免费调用，但有每小时和每日上限。 | 25 free calls/day total; up to 20 calls/hour per free model | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-16 |
-| [Kilo Gateway](https://yanstd888.github.io/awesome-free-ai/s/kilo-gateway/) | 通过 Kilo Gateway 提供免费模型池，并用 Auto Free 路由在免费模型间切换。 | 未公布 | 无需银行卡 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [ModelScope API-Inference](https://yanstd888.github.io/awesome-free-ai/s/modelscope/) | 注册用户可在部分开源模型上免费使用 API 推理。 | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [Nebius Token Factory](https://yanstd888.github.io/awesome-free-ai/s/nebius/) | Nebius Token Factory 提供开源模型；AI Cloud 额度可通过 AI Builder Program 获取。 | $25 in AI Cloud credits via the AI Builder Program | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [NVIDIA NIM](https://yanstd888.github.io/awesome-free-ai/s/nvidia-nim/) | 托管模型提供免费无服务器 API 端点，面向开发用途。 | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [OpenCode Zen](https://yanstd888.github.io/awesome-free-ai/s/opencode-zen/) | 编程模型 API，提供轮换的免费套餐，仅能通过 OpenCode 客户端使用。 | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [OpenRouter (:free models)](https://yanstd888.github.io/awesome-free-ai/s/openrouter-free/) | 许多模型的免费版本，以 :free 后缀标识。 | 20 requests/min; 50/day below 10 credits purchased, 1,000/day at 10+ | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [OrcaRouter](https://yanstd888.github.io/awesome-free-ai/s/orcarouter/) | 兼容 OpenAI 的路由器，提供永久免费的开源权重模型。 | Free models: 10 RPM, 50 requests/day (20 RPM, 800/day after $20 paid) | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-16 |
-| [OVHcloud AI Endpoints](https://yanstd888.github.io/awesome-free-ai/s/ovhcloud-ai-endpoints/) | 匿名免费访问托管在欧盟的开源权重模型，无需 API 密钥。 | 2 requests/minute per IP per model anonymously; 400/minute per project with a key | 无需注册 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [Pollinations (text)](https://yanstd888.github.io/awesome-free-ai/s/pollinations-text/) | OpenAI-compatible text API; a key is required and free balance comes from Quests. | Quest credits; amount not published | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [SambaNova Cloud](https://yanstd888.github.io/awesome-free-ai/s/sambanova/) | 免费套餐 API 访问开源模型，有每日速度限制。 | 20 RPM, 20 RPD, 200K TPD per model (Free Tier) | 无需银行卡 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [Scaleway Generative APIs](https://yanstd888.github.io/awesome-free-ai/s/scaleway-generative-apis/) | 欧洲托管的开源模型提供免费 token 额度。 | 1,000,000 tokens for new customers | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [SiliconFlow](https://yanstd888.github.io/awesome-free-ai/s/siliconflow/) | 在 100 多个模型、以付费为主的目录中提供永久免费模型。 | Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token | 无需银行卡 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/) （维护者项目） | AI token 市场，免费套餐提供共享每日 token 和公开 API 密钥。 | 1B tokens/day shared across all users | 无需注册 | OpenAI 格式 | 导入文件 | 2026-12-16 |
-| [Together AI](https://yanstd888.github.io/awesome-free-ai/s/together-ai/) | Ternary Bonsai 27B 一个模型在价格页标为免费；未公布限额。 | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [Upstage Console](https://yanstd888.github.io/awesome-free-ai/s/upstage/) | Document AI API with free File Search; model inference is billed. | File Search storage, processing and search free; model inference billed | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [Vaaya](https://yanstd888.github.io/awesome-free-ai/s/vaaya/) | 四种开源模型提供免费 OpenAI 兼容 API，每天 200,000 token，无需信用卡。 | 200,000 tokens/day, 30 requests/minute | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-16 |
-| [Vercel AI Gateway](https://yanstd888.github.io/awesome-free-ai/s/vercel-ai-gateway/) | 每个 Vercel 团队每月获得 5 美元 AI Gateway 额度，用于免费套餐模型。 | $5/month credit, free-tier models only | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [Z.AI / Zhipu Open Platform](https://yanstd888.github.io/awesome-free-ai/s/zhipu-bigmodel/) | GLM-4.7-Flash 和 GLM-4.6V-Flash 在开放平台免费，包含缓存。 | GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [Meta Model API](https://yanstd888.github.io/awesome-free-ai/s/meta-llama-api/) | Official Meta Model API with an OpenAI-compatible endpoint. | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 尚未 |
-| [Novita AI](https://yanstd888.github.io/awesome-free-ai/s/novita/) | Open-model API; no free credit amount is documented, only a free-to-start claim on the homepage. | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 尚未 |
-| [Xiaomi MiMo Platform](https://yanstd888.github.io/awesome-free-ai/s/xiaomi-mimo/) | Free API credits for Xiaomi MiMo models. | 未公布 | 未说明 |  | 已内置 | 尚未 |
+| [100milionseek](https://awesome-free-ai.yanstd.dev/s/100milionseek/) | OpenAI-compatible DeepSeek V4.1 Flash API with 100 million free tokens at sign-up. | 100M tokens once, no refill; 5 req/min; 5 concurrent; 198K input, 64K output | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-17 |
+| [AetherComputee](https://awesome-free-ai.yanstd.dev/s/aethercomputee/) | Free monthly token allowance for hosted models through an OpenAI-compatible API. | 50M tokens/month; 5M daily claim; 5 RPM and 5 concurrent requests | 未说明 | OpenAI 格式 | 导入文件 | 2026-12-19 |
+| [Agnes AI](https://awesome-free-ai.yanstd.dev/s/agnes-ai/) | Multimodal LLM API with a limited-time $0 promo on selected text, image and video models. | Promo $0/M on agnes-3.0-flash, image flash and agnes-video-2.5-flash; list prices apply after promo | 未说明 |  |  | 2026-12-19 |
+| [AI Horde](https://awesome-free-ai.yanstd.dev/s/ai-horde/) | Community-run, open-source text and image generation API that volunteers serve for free. | 未公布 | 未说明 |  |  | 2026-12-18 |
+| [AI21 Studio](https://awesome-free-ai.yanstd.dev/s/ai21/) | AI21 基础模型提供免费试用额度，无需信用卡。 | $10 credit, valid for 7 days | 无需银行卡 |  | 已内置 | 2026-12-16 |
+| [AIHubMix](https://awesome-free-ai.yanstd.dev/s/aihubmix/) | 41 free models; 10 trial calls, then daily quotas after a one-time $1 top-up. | 10 trial calls; after $1 top-up: 100 requests/day, 10/min, 1M tokens/day | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-18 |
+| [Aion Labs](https://awesome-free-ai.yanstd.dev/s/aion-labs/) | 免费套餐每日提供额度，可用于 API、Agent 任务和浏览器对话。 | 15 RPM, 20K tokens/minute, 20K tokens/day | 需银行卡, Payment card verified through Stripe; never charged | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [Alibaba Cloud Model Studio](https://awesome-free-ai.yanstd.dev/s/alibaba-model-studio/) | 新账户可获得每个 Qwen 模型的免费 token 配额。 | 1M tokens per model, valid 90 days | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [AMD Token Lab](https://awesome-free-ai.yanstd.dev/s/amd-token-lab/) | Complimentary Token Lab API points for AMD Developer Program members. | Complimentary Token Lab points; amount not published | 未说明 |  |  | 2026-12-19 |
+| [AnyAPI](https://awesome-free-ai.yanstd.dev/s/anyapi/) | 统一 API 网关，免费套餐每天 100K token。 | Free: 100K AnyTokens/day; all free models | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-16 |
+| [API Airforce](https://awesome-free-ai.yanstd.dev/s/api-airforce/) | Free API plan for basic models with a low per-minute and daily request cap. | 1 request/min, 1,000 requests/day | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [AxForge](https://awesome-free-ai.yanstd.dev/s/axforge/) | 每月免费 token 额度，适用于托管在欧盟的开源对话模型。 | 3M free tokens every 30 days, shared across 10 models | 需银行卡, Card added to unlock free tokens; nothing is charged | OpenAI 格式 | 导入文件 | 2026-12-16 |
+| [Baichuan AI](https://awesome-free-ai.yanstd.dev/s/baichuan-ai/) | Signup credit for Baichuan 2 Turbo tokens, valid for three months. | CNY 80 signup credit (~10M Baichuan 2 Turbo tokens), valid 3 months | 未说明 |  |  | 2026-12-19 |
+| [Baidu Qianfan](https://awesome-free-ai.yanstd.dev/s/baidu-qianfan/) | Baidu's model platform with a new-user quota of 1M free tokens valid for three months. | New users: 1M tokens per preset model, valid 3 months; ERNIE-4.5-Turbo-128K row listed | 未说明 |  |  | 2026-12-19 |
+| [Baseten](https://awesome-free-ai.yanstd.dev/s/baseten/) | 新工作区可获得测试和部署额度；没有永久免费套餐。 | 未公布 | 未说明 |  | 已内置 | 2026-12-16 |
+| [BazaarLink](https://awesome-free-ai.yanstd.dev/s/bazaarlink/) | Free API key for six free models with shared per-account daily limits. | 10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models; 2 concurrent | 无需银行卡 | OpenAI 格式 | 已内置 | 2026-12-20 |
+| [BF16](https://awesome-free-ai.yanstd.dev/s/bf16/) | Free API credit for uncensored model inference with zero prompt retention. | $0.20 one-time API credit | 未说明 |  |  | 2026-12-19 |
+| [BlockRun](https://awesome-free-ai.yanstd.dev/s/blockrun/) | Free-tier chat models with per-IP limits and no wallet or payment required. | 10 requests/minute and 100/hour per IP on free chat models | 无需注册 | OpenAI 格式 | 导入文件 | 2026-12-18 |
+| [Bytez](https://awesome-free-ai.yanstd.dev/s/bytez/) | Recurring free credit for serverless open and closed model APIs, refreshed every four weeks. | $1 credit every 4 weeks, expires after 4 weeks; open models up to 7B | 未说明 | OpenAI 格式 | 导入文件 | 2026-12-19 |
+| [Cerebras Inference](https://awesome-free-ai.yanstd.dev/s/cerebras/) | 推理 API，提供 5 美元试用额度，并按 token 限速。 | Free Trial, 1M tokens/day per model; 5-15 RPM, 30K TPM | Verified payment method | OpenAI 格式 | 已内置 | 2026-12-20 |
+| [CheapLLM](https://awesome-free-ai.yanstd.dev/s/cheapllm/) | qwen4-35b-a3b is free with no hourly limit; DeepSeek models are credit-only. | qwen4-35b-a3b free: no hourly limit, 4 concurrent, 1,048,576-token context | 未说明 | OpenAI 格式 | 导入文件 | 2026-12-18 |
+| [CLōD](https://awesome-free-ai.yanstd.dev/s/clod/) | Free text, image and video models with daily allowances and no card required. | 50 text req + 200K tokens/day; 3 video + 5 image/day; 8K in/2K out per request | 无需银行卡 |  |  | 2026-12-18 |
+| [Cloudflare Workers AI](https://awesome-free-ai.yanstd.dev/s/cloudflare-workers-ai/) | Workers AI 每天提供免费 neuron 额度，用于文本、图像和语音模型。 | 10,000 Neurons/day | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [Cohere](https://awesome-free-ai.yanstd.dev/s/cohere/) | Command、Embed 和 Rerank 模型提供试用 API 密钥。 | 1,000 API calls/month | 未说明 | 自有格式 | 已内置 | 2026-12-16 |
+| [Dahl Inference](https://awesome-free-ai.yanstd.dev/s/dahl-inference/) | First 100 million tokens are free, no card required; then usage is paid. | 100M tokens one-time; no card | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-18 |
+| [DeepL API](https://awesome-free-ai.yanstd.dev/s/deepl/) | One-time free character allowance for the DeepL translation API. | 1M characters one-time; 1 API key; 1 glossary; 30-day audit logs | 未说明 |  |  | 2026-12-19 |
+| [Fireworks AI](https://awesome-free-ai.yanstd.dev/s/fireworks-ai/) | New accounts get a one-time $1 starter credit; a payment method is needed after it runs out. | $1 one-time starter credit | 未说明 |  |  | 2026-12-18 |
+| [Free.ai](https://awesome-free-ai.yanstd.dev/s/free-ai/) | 兼容 OpenAI 的 API，自托管模型每天提供免费 token 池。 | Free: 30K tokens/day; monthly request cap depends on plan | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-19 |
+| [FreeInference](https://awesome-free-ai.yanstd.dev/s/freeinference/) | OpenAI- and Anthropic-compatible API free for research and education, no card required. | Not published; generous quota for research and prototyping | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-18 |
+| [Freepi](https://awesome-free-ai.yanstd.dev/s/freepi/) | Ad-supported LLM API; signed-in accounts get a daily free allowance, amount not published. | Daily free allowance, amount not published; up to 4 concurrent sessions; DeepSeek V4.1 Flash uncounted (limited time) | 无需银行卡 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [Gonka Broker](https://awesome-free-ai.yanstd.dev/s/gonka-broker/) | 每月免费套餐，跨开源模型至少 100 万 token，按自然月更新。 | At least 1M tokens/month, renewed monthly | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-16 |
+| [Google AI Studio (Gemini API)](https://awesome-free-ai.yanstd.dev/s/google-ai-studio/) | 多个 Gemini 模型提供免费套餐；输入和输出 token 免费，但有按模型的速度限制。 | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [GrexLabs](https://awesome-free-ai.yanstd.dev/s/grexlabs/) | 无需密钥的 OpenAI 兼容网关，提供 :free 模型免费层和每日请求上限。 | keyless 100 requests/day (60/min, 20/10s); free API key 1,000/day | 无需注册 | OpenAI 格式 | 导入文件 | 2026-12-16 |
+| [Groq](https://awesome-free-ai.yanstd.dev/s/groq/) | 面向开源模型的免费套餐，提供高速 LPU 推理。 | Per-model RPM/RPD/TPM/TPD caps; see the Free Plan Limits table | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [IBM watsonx.ai](https://awesome-free-ai.yanstd.dev/s/ibm-watsonx-ai/) | Free Lite plan for IBM watsonx.ai with monthly token, compute, and document-processing quotas. | 300k tokens/month; 20 CUH/month; 100 document pages/month; 2 requests/second | 未说明 |  |  | 2026-12-19 |
+| [iFlytek Spark](https://awesome-free-ai.yanstd.dev/s/xfyun-spark/) | Free quota for iFlytek Spark's OpenAI-compatible HTTP API, with Spark Lite free. | Spark Lite free; free quota for other models must be claimed; amount not published | 未说明 | OpenAI 格式 | 导入文件 | 2026-12-19 |
+| [Inferbase](https://awesome-free-ai.yanstd.dev/s/inferbase/) | LLM inference API with a $0 plan, monthly request cap and a daily free-model allowance. | Free: 5,000 requests/month, daily allowance on free models; free models 10-day trial, one top-up keeps allowance | 无需银行卡 |  |  | 2026-12-19 |
+| [Inference.net](https://awesome-free-ai.yanstd.dev/s/inference-net/) | Pay-as-you-go open-model API; an optional phone-verification credit and a $5 welcome credit on first payment. | Phone-verification credit (conditional, amount not published); $5 welcome credit on first eligible payment | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [Infomaniak AI Services](https://awesome-free-ai.yanstd.dev/s/infomaniak/) | One-month free credit for Infomaniak's hosted AI services. | 1M credits for one month; credit card required | 需银行卡 |  |  | 2026-12-19 |
+| [Inpherio](https://awesome-free-ai.yanstd.dev/s/inpherio/) | 英国模型市场，标注 Free 的模型可免费调用，但有每小时和每日上限。 | 25 free calls/day total; up to 20 calls/hour per free model | 无需银行卡, Verified email and 2FA | OpenAI 格式 | 导入文件 | 2026-12-20 |
+| [Kado](https://awesome-free-ai.yanstd.dev/s/kado/) | Permanent free LLM gateway with a daily request and token cap and no paid tier. | 60 req/min burst; 1,000 requests or 2M effective tokens per UTC day | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-19 |
+| [Kilo Gateway](https://awesome-free-ai.yanstd.dev/s/kilo-gateway/) | 通过 Kilo Gateway 提供免费模型池，并用 Auto Free 路由在免费模型间切换。 | 未公布 | 无需银行卡 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [KiosAPI](https://awesome-free-ai.yanstd.dev/s/kiosapi/) | OpenAI-compatible Indonesian API; verified accounts get 50 free model requests per day. | 50 requests/day per account (reset 07:00 WIB); 5 requests/min; max output ~2048 tokens and ~24k input characters per request | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [KRAFTON Raon](https://awesome-free-ai.yanstd.dev/s/krafton-raon/) | KRAFTON's Raon LLM API is free for a limited time; SDKs, docs and a playground are included. | Not published; free for a limited time; per-user token/request limits may apply | 未说明 |  |  | 2026-12-18 |
+| [LLM.kiwi](https://awesome-free-ai.yanstd.dev/s/llm-kiwi/) | Free plan with three API keys, hosted chat and baseline rate limits, no card required. | Not published; 3 API keys and baseline rate limits on the free plan | 无需银行卡 |  |  | 2026-12-18 |
+| [LLMTR](https://awesome-free-ai.yanstd.dev/s/llmtr/) | Turkish LLM gateway with a free model catalog; exact rate limits are not published. | Not published; free models listed in the catalog | 未说明 | OpenAI 格式 | 导入文件 | 2026-12-18 |
+| [MegaNova](https://awesome-free-ai.yanstd.dev/s/meganova/) | Free Tier 1 access to smaller hosted models without a credit card. | Tier 1 free; models under 100B; free daily quota, amount not published | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-19 |
+| [Merkium](https://awesome-free-ai.yanstd.dev/s/merkium/) | Charon and Neptune are free; no credit card or billing step required. | 30 requests/minute per API key; Charon and Neptune are free | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-18 |
+| [Mixlayer](https://awesome-free-ai.yanstd.dev/s/mixlayer/) | Free model access without prepaid credit; paid models draw from account credit. | Not published; free models need no prepaid credit | 未说明 |  |  | 2026-12-18 |
+| [ModelScope API-Inference](https://awesome-free-ai.yanstd.dev/s/modelscope/) | 注册用户可在部分开源模型上免费使用 API 推理。 | 未公布 | Alibaba Cloud binding and real-name verification | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [Munito](https://awesome-free-ai.yanstd.dev/s/munito/) | Free tier for phone-verified accounts on a hosted model API. | Free tier for a verified phone number while capacity lasts; amount not published | 需手机号 |  |  | 2026-12-19 |
+| [Nebius Token Factory](https://awesome-free-ai.yanstd.dev/s/nebius/) | Nebius Token Factory 提供开源模型；AI Cloud 额度可通过 AI Builder Program 获取。 | $25 in AI Cloud credits via the AI Builder Program | AI Builder Program enrollment for the $25 credit | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [NLP Cloud](https://awesome-free-ai.yanstd.dev/s/nlp-cloud/) | New accounts get $15 in free credit on the pay-as-you-go plan. | $15 one-time credit | 未说明 |  |  | 2026-12-18 |
+| [Nous Portal](https://awesome-free-ai.yanstd.dev/s/nous-portal/) | Model API portal with a free Solar Mini 4.5 model alongside paid frontier models. | Free model: Upstage Solar Mini 4.5 (`upstage/solar-mini-4-5:free`); paid models separate | 未说明 |  |  | 2026-12-19 |
+| [NovAI](https://awesome-free-ai.yanstd.dev/s/novai/) | Five Chinese models free through one OpenAI-compatible endpoint: 10 calls/day and 5 requests/minute. | 10 free-model calls/day; 5 requests/minute; no card, deposit or phone | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-18 |
+| [Novita AI](https://awesome-free-ai.yanstd.dev/s/novita/) | Open-model API; no free credit amount is documented, only a free-to-start claim on the homepage. | Trial credits when eligible; no free amount published | 未说明 | OpenAI 格式 | 已内置 | 2026-12-17 |
+| [NVIDIA NIM](https://awesome-free-ai.yanstd.dev/s/nvidia-nim/) | 托管模型提供免费无服务器 API 端点，面向开发用途。 | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [OpenCode Zen](https://awesome-free-ai.yanstd.dev/s/opencode-zen/) | 编程模型 API，提供轮换的免费套餐，仅能通过 OpenCode 客户端使用。 | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [OpenRouter (:free models)](https://awesome-free-ai.yanstd.dev/s/openrouter-free/) | 许多模型的免费版本，以 :free 后缀标识。 | 20 requests/min; 50/day below 10 credits purchased, 1,000/day at 10+ | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [OpenTyphoon](https://awesome-free-ai.yanstd.dev/s/opentyphoon/) | Thai LLM API free to use as a research showcase, with usage data collected by the provider. | 5 req/s, 200 req/min (instruction); OCR 2/s, 20/min; ASR 100/min | 未说明 |  |  | 2026-12-18 |
+| [Opper](https://awesome-free-ai.yanstd.dev/s/opper/) | Free models in the Opper playground and API, with an API key and no credit card. | Not published; free models available in playground and API | 无需银行卡 |  |  | 2026-12-18 |
+| [OrcaRouter](https://awesome-free-ai.yanstd.dev/s/orcarouter/) | 兼容 OpenAI 的路由器，提供永久免费的开源权重模型。 | Free models: 10 RPM, 50 requests/day (20 RPM, 800/day after $20 paid) | 无需银行卡, GitHub account with some history, or a paid purchase, for always-free models | OpenAI 格式 | 导入文件 | 2026-12-16 |
+| [OVHcloud AI Endpoints](https://awesome-free-ai.yanstd.dev/s/ovhcloud-ai-endpoints/) | 匿名免费访问托管在欧盟的开源权重模型，无需 API 密钥。 | 2 requests/minute per IP per model anonymously; 400/minute per project with a key | 无需注册 | OpenAI 格式 | 已内置 | 2026-12-18 |
+| [PLaMo](https://awesome-free-ai.yanstd.dev/s/plamo/) | Free plan for PLaMo models, including zero-cost trial models with published limits. | Free plan; fin-beta free; translate-trial free until 2027-01-31 | 未说明 |  |  | 2026-12-19 |
+| [Plugsky](https://awesome-free-ai.yanstd.dev/s/plugsky/) | Free API tier for the micro and lite models with a rolling 5-hour request and token window. | Rolling 5-hour window: ~21 req / 10,417 tokens (new), ~105 / 52,084 (older); 1 concurrent, 30 RPM, 2,000 output/request | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-17 |
+| [Pollinations (text)](https://awesome-free-ai.yanstd.dev/s/pollinations-text/) | OpenAI-compatible text API; a key is required and free balance comes from Quests. | Quest credits; amount not published | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [Puter](https://awesome-free-ai.yanstd.dev/s/puter/) | Developer access to Puter's AI API where each user's account covers usage. | Free monthly allowance, amount not published; 30 AI req/10s per visitor, 600 total | 未说明 |  |  | 2026-12-19 |
+| [Regolo.ai](https://awesome-free-ai.yanstd.dev/s/regolo-ai/) | 30-day free trial with 1M tokens/day, all core models and no credit card. | 30 days; 1M tokens/day; stricter rate limits; no card | 无需银行卡 |  |  | 2026-12-18 |
+| [Replicate](https://awesome-free-ai.yanstd.dev/s/replicate/) | Free runs on select public models before billing setup is required. | Free runs on select models; billing required after a short allowance | 未说明 |  |  | 2026-12-19 |
+| [Requesty](https://awesome-free-ai.yanstd.dev/s/requesty/) | Free models through one OpenAI-compatible gateway, with daily request limits per organization. | Not published; daily request limit per organization; no token charges | 未说明 | OpenAI 格式 | 导入文件 | 2026-12-18 |
+| [Routeway](https://awesome-free-ai.yanstd.dev/s/routeway/) | Free models marked ':free' cost $0, with 20 requests/minute and 200 requests/day. | 20 requests/minute and 200 requests/day on ':free' models | 未说明 | OpenAI 格式 | 导入文件 | 2026-12-18 |
+| [SambaNova Cloud](https://awesome-free-ai.yanstd.dev/s/sambanova/) | 免费套餐 API 访问开源模型，有每日速度限制。 | 60 RPM, 12,000 RPD per model (Free Tier) | 无需银行卡 | OpenAI 格式 | 已内置 | 2026-12-19 |
+| [Scaleway Generative APIs](https://awesome-free-ai.yanstd.dev/s/scaleway-generative-apis/) | 欧洲托管的开源模型提供免费 token 额度。 | 1,000,000 tokens for new customers | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [SEA-LION](https://awesome-free-ai.yanstd.dev/s/sea-lion/) | Free API access to SEA-LION models for proof-of-concept use, limited to 10 requests per minute. | 10 requests/minute; proof-of-concept only; no limit increase | 未说明 | OpenAI 格式 | 导入文件 | 2026-12-19 |
+| [SenseNova](https://awesome-free-ai.yanstd.dev/s/sensenova/) | SenseNova's public beta is free, with 6.9 Flash and U1.6 Lite on the Free plan. | Free plan: 6.9 Flash + U1.6 Lite; CNY 0 during public beta | 未说明 |  |  | 2026-12-18 |
+| [SiliconFlow](https://awesome-free-ai.yanstd.dev/s/siliconflow/) | 在 100 多个模型、以付费为主的目录中提供永久免费模型。 | Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token | 无需银行卡, Identity verification | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [SimpleLLM](https://awesome-free-ai.yanstd.dev/s/simplellm/) | Free models on an OpenAI-compatible API with one concurrent request per account. | Free models: 1 concurrent request per account; hourly/daily caps unpublished | 未说明 | OpenAI 格式 | 导入文件 | 2026-12-19 |
+| [SuperToken](https://awesome-free-ai.yanstd.dev/s/supertoken/) （维护者项目） | AI token 市场，免费套餐提供共享每日 token 和公开 API 密钥。 | 250,000,000 tokens/day shared across all free-tier users | 无需注册 | OpenAI 格式 | 导入文件 | 2026-12-17 |
+| [Synap402](https://awesome-free-ai.yanstd.dev/s/synap402/) | Daily free token allowance for an LLM API, with per-key and per-network rate limits. | 100k tokens and 50 req/day; 10 req/min/key; network 300k tokens/150 req/day; max output 4,096 | 未说明 |  |  | 2026-12-19 |
+| [Tencent TokenHub](https://awesome-free-ai.yanstd.dev/s/tencent-tokenhub/) | Free one-year token quota for language models on Tencent TokenHub, shared across models. | 1M tokens per language model, valid 1 year; shared across models; one claim per model | 未说明 |  |  | 2026-12-19 |
+| [Together AI](https://awesome-free-ai.yanstd.dev/s/together-ai/) | Ternary Bonsai 27B 一个模型在价格页标为免费；未公布限额。 | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [Token Harbor](https://awesome-free-ai.yanstd.dev/s/token-harbor/) | Free weekly allowance for a rotating lineup of models on an OpenAI-compatible API. | Free allowance resets every rolling 7 days; amount not published | 无需银行卡 |  |  | 2026-12-19 |
+| [UncensoredLabs](https://awesome-free-ai.yanstd.dev/s/uncensoredlabs/) | Free tier for one abliterated model with no daily cap and email verification. | Qwen4 35B A3B free: no daily cap, 10 RPM, 2 concurrent, 256K context, 32K output | 未说明 |  |  | 2026-12-19 |
+| [Upstage Console](https://awesome-free-ai.yanstd.dev/s/upstage/) | Document AI API with free File Search; model inference is billed. | File Search storage, processing and search free; model inference billed | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [Vaaya](https://awesome-free-ai.yanstd.dev/s/vaaya/) | 四种开源模型提供免费 OpenAI 兼容 API，每天 200,000 token，无需信用卡。 | 200,000 tokens/day, 30 requests/minute | 无需银行卡, GitHub account at least 90 days old | OpenAI 格式 | 导入文件 | 2026-12-16 |
+| [Vercel AI Gateway](https://awesome-free-ai.yanstd.dev/s/vercel-ai-gateway/) | 每个 Vercel 团队每月获得 5 美元 AI Gateway 额度，用于免费套餐模型。 | $5/month credit, free-tier models only | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [VLM Run](https://awesome-free-ai.yanstd.dev/s/vlm-run/) | Vision-language API with a $0 Starter plan, $10 signup balance and a 10 request/min cap. | Starter $0/mo; $10 one-time signup balance; up to 10 requests/min | 未说明 |  |  | 2026-12-19 |
+| [Volcengine Ark](https://awesome-free-ai.yanstd.dev/s/volcengine-ark/) | Free trial inference quota for new Volcengine Ark users, applied per model. | Trial inference quota per model; amount in console; excludes plugins and knowledge base | 未说明 |  |  | 2026-12-19 |
+| [Z.AI / Zhipu Open Platform](https://awesome-free-ai.yanstd.dev/s/zhipu-bigmodel/) | GLM-4.7-Flash 和 GLM-4.6V-Flash 在开放平台免费，包含缓存。 | GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [Zro MoonMath](https://awesome-free-ai.yanstd.dev/s/zro-moonmath/) | DeepSeek V4.1 Flash free every day with a resetting allowance; requests may be retained. | Not published; daily free allowance on DeepSeek V4.1 Flash, resets daily | 未说明 |  |  | 2026-12-18 |
+| [FriendliAI](https://awesome-free-ai.yanstd.dev/s/friendli-ai/) | Inference platform offering trial services free for a limited period. | Trial Services may be free for a limited period; amount not published | 未说明 |  |  | 尚未 |
 
 <a id="chat"></a>
 
 ## 聊天应用
 
-可在浏览器或手机上免费使用的 AI 助手。 15 项服务，13 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/chat/).
+可在浏览器或手机上免费使用的 AI 助手。 18 项服务，17 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/chat/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
-| [ChatGPT](https://yanstd888.github.io/awesome-free-ai/s/chatgpt/) | 免费套餐：GPT-6 文本对话不限量，上传、图像生成、语音和深度研究有额度限制。 | Unlimited text chats with GPT-6; limited uploads, image creation, voice and deep research | 未说明 | 2026-12-16 |
-| [Claude](https://yanstd888.github.io/awesome-free-ai/s/claude/) | 免费套餐：Claude 每 5 小时及每周的使用额度有限。 | Limited usage every 5 hours and every week | 未说明 | 2026-12-16 |
-| [Duck.ai](https://yanstd888.github.io/awesome-free-ai/s/duck-ai/) | Private free chat with several third-party models, anonymized by DuckDuckGo. | 未公布 | 未说明 | 2026-12-16 |
-| [Gemini app](https://yanstd888.github.io/awesome-free-ai/s/gemini-app/) | 免费 Gemini 助手，可使用 Gemini、部分功能及 15 GB 云存储。 | Your limit refreshes every 5 hours until you reach your weekly limit. | 未说明 | 2026-12-16 |
-| [Grok](https://yanstd888.github.io/awesome-free-ai/s/grok/) | Free plan with limited AI usage and chat requests on Grok. | Limited AI usage and limited chat requests | 未说明 | 2026-12-16 |
-| [Kimi](https://yanstd888.github.io/awesome-free-ai/s/kimi/) | Chat with Moonshot's Kimi models and long-context document reading. | Free plan: $0; 1 agent concurrent task | 未说明 | 2026-12-16 |
-| [LMArena](https://yanstd888.github.io/awesome-free-ai/s/lmarena/) | Free side-by-side chat with many frontier and open models, no subscription required. | 未公布 | 未说明 | 2026-12-16 |
-| [Microsoft Copilot](https://yanstd888.github.io/awesome-free-ai/s/microsoft-copilot/) | 使用 Microsoft 账户即可免费使用 Copilot 助手；部分功能有使用限制。 | Some capabilities subject to usage limits | 未说明 | 2026-12-16 |
-| [Mistral Le Chat](https://yanstd888.github.io/awesome-free-ai/s/le-chat/) | 免费 Mistral 套餐，消息、网页搜索和编程会话有额度限制。 | Limited messages and web searches; limited coding sessions | 未说明 | 2026-12-16 |
-| [Perplexity](https://yanstd888.github.io/awesome-free-ai/s/perplexity/) | 免费 AI 搜索，回答附带来源；Pro 和 Max 套餐提供更多模型与额度。 | 未公布 | 未说明 | 2026-12-16 |
-| [Poe](https://yanstd888.github.io/awesome-free-ai/s/poe/) | Daily free points to chat with many models and bots on Poe. | Non-paying users receive points daily, which reset at the end of each 24-hour period. | 未说明 | 2026-12-16 |
-| [Qwen Chat](https://yanstd888.github.io/awesome-free-ai/s/qwen-chat/) | 免费 Qwen 助手，支持对话、搜索、图像和视频生成。 | 未公布 | 未说明 | 2026-12-16 |
-| [Z.ai Chat](https://yanstd888.github.io/awesome-free-ai/s/z-ai-chat/) | Chat with Z.ai's GLM models; guest mode works without an account. | Not published | 无需注册 | 2026-12-16 |
-| [DeepSeek Chat](https://yanstd888.github.io/awesome-free-ai/s/deepseek-chat/) | Web and app chat with DeepSeek's latest models, including reasoning mode. | 未公布 | 未说明 | 尚未 |
-| [Meta AI](https://yanstd888.github.io/awesome-free-ai/s/meta-ai/) | Assistant on web and Meta apps, including image generation. | 未公布 | 未说明 | 尚未 |
+| [ChatGPT](https://awesome-free-ai.yanstd.dev/s/chatgpt/) | 免费套餐：GPT-6 文本对话不限量，上传、图像生成、语音和深度研究有额度限制。 | Unlimited text chats with GPT-6; limited uploads, image creation, voice and deep research | 未说明 | 2026-12-16 |
+| [Claude](https://awesome-free-ai.yanstd.dev/s/claude/) | 免费套餐：Claude 每 5 小时及每周的使用额度有限。 | Limited usage every 5 hours and every week | 未说明 | 2026-12-16 |
+| [DeepSeek Chat](https://awesome-free-ai.yanstd.dev/s/deepseek-chat/) | Web and app chat with DeepSeek's latest models, including reasoning mode. | Not published | 未说明 | 2026-12-17 |
+| [Duck.ai](https://awesome-free-ai.yanstd.dev/s/duck-ai/) | Private free chat with several third-party models, anonymized by DuckDuckGo. | 未公布 | 未说明 | 2026-12-16 |
+| [Freebuff](https://awesome-free-ai.yanstd.dev/s/freebuff/) | Free unlimited AI chat, assistant and coding agent paid for by ads, on web, desktop and CLI. | Unlimited free use; one ad banner; one account per person | 未说明 | 2026-12-17 |
+| [Grok](https://awesome-free-ai.yanstd.dev/s/grok/) | Free plan with limited AI usage and chat requests on Grok. | Limited AI usage and limited chat requests | 未说明 | 2026-12-16 |
+| [Jivam AI](https://awesome-free-ai.yanstd.dev/s/jivam-ai/) | Free desktop chat app for Windows, macOS and Ubuntu; managed plan gives 50 messages/day, or bring your own Sarvam AI or Krutrim Cloud key. | 50 messages/day on managed free plan; BYOK has no app limit (provider limits apply) | 无需银行卡, Sarvam AI or Krutrim Cloud key for BYOK; Jivam account for managed plan | 2026-12-17 |
+| [Kimi](https://awesome-free-ai.yanstd.dev/s/kimi/) | Chat with Moonshot's Kimi models and long-context document reading. | Free plan: $0; 1 agent concurrent task | 未说明 | 2026-12-16 |
+| [Lille](https://awesome-free-ai.yanstd.dev/s/lille/) | Free open-source autonomous AI agent app for Android with persistent chats and a visible browser panel; no API key to buy. | Not published |  | 2026-12-17 |
+| [LMArena](https://awesome-free-ai.yanstd.dev/s/lmarena/) | Free side-by-side chat with many frontier and open models, no subscription required. | 未公布 | 未说明 | 2026-12-16 |
+| [Meta AI](https://awesome-free-ai.yanstd.dev/s/meta-ai/) | Assistant on web and Meta apps, including image generation. | Everyday use free; usage limits on some compute-intensive features; paid subscription for more | 未说明 | 2026-12-17 |
+| [Microsoft Copilot](https://awesome-free-ai.yanstd.dev/s/microsoft-copilot/) | 使用 Microsoft 账户即可免费使用 Copilot 助手；部分功能有使用限制。 | Some capabilities subject to usage limits | 未说明 | 2026-12-16 |
+| [Mistral Le Chat](https://awesome-free-ai.yanstd.dev/s/le-chat/) | 免费 Mistral 套餐，消息、网页搜索和编程会话有额度限制。 | Limited messages and web searches; limited coding sessions | 未说明 | 2026-12-16 |
+| [Perplexity](https://awesome-free-ai.yanstd.dev/s/perplexity/) | 免费 AI 搜索，回答附带来源；Pro 和 Max 套餐提供更多模型与额度。 | 未公布 | 未说明 | 2026-12-16 |
+| [Poe](https://awesome-free-ai.yanstd.dev/s/poe/) | Daily free points to chat with many models and bots on Poe. | Non-paying users receive points daily, which reset at the end of each 24-hour period. | 未说明 | 2026-12-16 |
+| [Qwen Chat](https://awesome-free-ai.yanstd.dev/s/qwen-chat/) | 免费 Qwen 助手，支持对话、搜索、图像和视频生成。 | 未公布 | 未说明 | 2026-12-16 |
+| [Z.ai Chat](https://awesome-free-ai.yanstd.dev/s/z-ai-chat/) | Chat with Z.ai's GLM models; guest mode works without an account. | Not published | 无需注册 | 2026-12-16 |
+| [Gemini app](https://awesome-free-ai.yanstd.dev/s/gemini-app/) | 免费 Gemini 助手，可使用 Gemini、部分功能及 15 GB 云存储。 | Your limit refreshes every 5 hours until you reach your weekly limit. | 未说明 | 不可用 |
 
 <a id="coding"></a>
 
 ## 编程智能体与 IDE
 
-提供免费套餐或可自带密钥的编辑器、终端智能体和应用生成器。 20 项服务，20 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/coding/).
+提供免费套餐或可自带密钥的编辑器、终端智能体和应用生成器。 24 项服务，22 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/coding/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
-| [Aider](https://yanstd888.github.io/awesome-free-ai/s/aider/) | Open-source AI pair programming in the terminal; works with free APIs and local models. | 未公布 |  | 2026-12-16 |
-| [Amazon Q Developer Free](https://yanstd888.github.io/awesome-free-ai/s/amazon-q-developer/) | Perpetual free tier with 50 agentic requests per month for AWS Builder ID or IAM users. | 50 agentic requests/month; 1,000 lines of code/month for Java upgrades | 未说明 | 2026-12-16 |
-| [Bolt.new](https://yanstd888.github.io/awesome-free-ai/s/bolt-new/) | Browser-based full-stack app builder with a free token allowance. | 1M tokens per month; 300K tokens daily limit | 无需银行卡 | 2026-12-16 |
-| [Cline](https://yanstd888.github.io/awesome-free-ai/s/cline/) | Open-source coding agent for IDE and CLI with rotating free model promotions. | Free model promotions: limited usage quota, rotating models |  | 2026-12-16 |
-| [Continue](https://yanstd888.github.io/awesome-free-ai/s/continue/) | Open-source coding agent for VS Code and JetBrains; repo read-only after Cursor acquisition. | 未公布 |  | 2026-12-16 |
-| [GitHub Copilot Free](https://yanstd888.github.io/awesome-free-ai/s/github-copilot-free/) | Free Copilot plan with 2,000 completions per month and entry-level models. | 2,000 completions/month; entry-level models | 无需银行卡 | 2026-12-16 |
-| [Goose](https://yanstd888.github.io/awesome-free-ai/s/goose/) | Open-source desktop and CLI agent supporting 85+ model providers or local models. | 未公布 |  | 2026-12-16 |
-| [Jules](https://yanstd888.github.io/awesome-free-ai/s/jules/) | Google's asynchronous coding agent with a daily free task allowance. | 15 tasks/day; 3 concurrent tasks | 未说明 | 2026-12-16 |
-| [Kilo Code](https://yanstd888.github.io/awesome-free-ai/s/kilo-code/) | Open-source VS Code, JetBrains and CLI agent with free models via Kilo Gateway. | 未公布 |  | 2026-12-16 |
-| [Kiro](https://yanstd888.github.io/awesome-free-ai/s/kiro/) | Spec-driven AI IDE with a free tier of monthly credits. | 50 credits/month; open-weight models and Claude Sonnet 4.5 | 未说明 | 2026-12-16 |
-| [Lovable](https://yanstd888.github.io/awesome-free-ai/s/lovable/) | AI app builder with a free plan (free grants, no credit card needed); paid plans add credits. | Free grants (amount not published) | 未说明 | 2026-12-16 |
-| [MiMo Code](https://yanstd888.github.io/awesome-free-ai/s/mimo-code/) | Xiaomi's open-source terminal coding agent, free to install and run. | 未公布 |  | 2026-12-16 |
-| [OpenCode](https://yanstd888.github.io/awesome-free-ai/s/opencode/) | Open-source terminal, desktop and web coding agent; bring your own model provider. | 未公布 |  | 2026-12-16 |
-| [OpenHands](https://yanstd888.github.io/awesome-free-ai/s/openhands/) | Open-source software engineering agent; free to self-host, with a free hosted cloud. | 未公布 |  | 2026-12-16 |
-| [Qoder](https://yanstd888.github.io/awesome-free-ai/s/qoder/) | AI coding IDE with a free plan, limited completions and a 2-week Pro trial. | Free: 2-week Pro trial with 300 Credits; limited completions & next edits | 未说明 | 2026-12-16 |
-| [Qwen Code](https://yanstd888.github.io/awesome-free-ai/s/qwen-code/) | Open-source terminal coding agent for Qwen; OAuth access needs a Qwen Plus or Pro subscription. | 未公布 |  | 2026-12-16 |
-| [Trae](https://yanstd888.github.io/awesome-free-ai/s/trae/) | AI IDE with a free plan (one-time usage allowance); paid plans start at $8/month. | Free: one-time usage allowance that does not reset monthly | 未说明 | 2026-12-16 |
-| [v0 by Vercel](https://yanstd888.github.io/awesome-free-ai/s/v0/) | AI UI and app generator with a free plan capped at 7 messages a day. | 7 messages/day on the Free plan | 未说明 | 2026-12-16 |
-| [Warp](https://yanstd888.github.io/awesome-free-ai/s/warp/) | Agentic terminal with a free Start plan at $0/month plus pay-as-you-go usage. | 未公布 | 未说明 | 2026-12-16 |
-| [Windsurf Free](https://yanstd888.github.io/awesome-free-ai/s/windsurf-free/) | Free plan with a light quota to code with agents and unlimited Tab completions. | Light quota to code with agents; limited model availability; unlimited inline edits and Tab | 未说明 | 2026-12-16 |
+| [Aider](https://awesome-free-ai.yanstd.dev/s/aider/) | Open-source AI pair programming in the terminal; works with free APIs and local models. | 未公布 |  | 2026-12-16 |
+| [Amazon Q Developer Free](https://awesome-free-ai.yanstd.dev/s/amazon-q-developer/) | Perpetual free tier with 50 agentic requests per month for AWS Builder ID or IAM users. | 50 agentic requests/month; 1,000 lines of code/month for Java upgrades | 未说明 | 2026-12-16 |
+| [Bolt.new](https://awesome-free-ai.yanstd.dev/s/bolt-new/) | Browser-based full-stack app builder with a free token allowance. | 1M tokens per month; 300K tokens daily limit | 无需银行卡 | 2026-12-16 |
+| [Cline](https://awesome-free-ai.yanstd.dev/s/cline/) | Open-source coding agent for IDE and CLI with rotating free model promotions. | Free model promotions: limited usage quota, rotating models |  | 2026-12-16 |
+| [CodeRabbit](https://awesome-free-ai.yanstd.dev/s/coderabbit/) | AI code review tool with a 14-day Advanced trial and no credit card required. | 14-day Advanced trial, then paid per review; no card required for trial | 无需银行卡 | 2026-12-19 |
+| [Continue](https://awesome-free-ai.yanstd.dev/s/continue/) | Open-source coding agent for VS Code and JetBrains; repo read-only after Cursor acquisition. | 未公布 |  | 2026-12-16 |
+| [GitHub Copilot Free](https://awesome-free-ai.yanstd.dev/s/github-copilot-free/) | Free Copilot plan with 2,000 completions per month and entry-level models. | 2,000 completions/month; entry-level models | 无需银行卡 | 2026-12-16 |
+| [Goose](https://awesome-free-ai.yanstd.dev/s/goose/) | Open-source desktop and CLI agent supporting 85+ model providers or local models. | 未公布 |  | 2026-12-16 |
+| [JetBrains AI](https://awesome-free-ai.yanstd.dev/s/jetbrains-ai/) | AI assistant in JetBrains IDEs with no completion cap and three free credits a month. | Free: unlimited AI completion, 3 AI credits/month; commercial IDE editions only | 未说明 | 2026-12-19 |
+| [Jules](https://awesome-free-ai.yanstd.dev/s/jules/) | Google's asynchronous coding agent with a daily free task allowance. | 15 tasks/day; 3 concurrent tasks | 未说明 | 2026-12-16 |
+| [Kilo Code](https://awesome-free-ai.yanstd.dev/s/kilo-code/) | Open-source VS Code, JetBrains and CLI agent with free models via Kilo Gateway. | 未公布 |  | 2026-12-16 |
+| [Kiro](https://awesome-free-ai.yanstd.dev/s/kiro/) | Spec-driven AI IDE with a free tier of monthly credits. | 50 credits/month; open-weight models and Claude Sonnet 4.5 | 未说明 | 2026-12-16 |
+| [Lovable](https://awesome-free-ai.yanstd.dev/s/lovable/) | AI app builder with a free plan (free grants, no credit card needed); paid plans add credits. | Free grants (amount not published) | 未说明 | 2026-12-16 |
+| [MiMo Code](https://awesome-free-ai.yanstd.dev/s/mimo-code/) | Xiaomi's open-source terminal coding agent, free to install and run. | 未公布 |  | 2026-12-16 |
+| [OpenCode](https://awesome-free-ai.yanstd.dev/s/opencode/) | Open-source terminal, desktop and web coding agent; bring your own model provider. | 未公布 |  | 2026-12-16 |
+| [OpenHands](https://awesome-free-ai.yanstd.dev/s/openhands/) | Open-source software engineering agent; free to self-host, with a free hosted cloud. | 未公布 |  | 2026-12-16 |
+| [Qoder](https://awesome-free-ai.yanstd.dev/s/qoder/) | AI coding IDE with a free plan, limited completions and a 2-week Pro trial. | Free: 2-week Pro trial with 300 Credits; limited completions & next edits | 未说明 | 2026-12-16 |
+| [Qwen Code](https://awesome-free-ai.yanstd.dev/s/qwen-code/) | Open-source terminal coding agent for Qwen; OAuth access needs a Qwen Plus or Pro subscription. | 未公布 |  | 2026-12-16 |
+| [Trae](https://awesome-free-ai.yanstd.dev/s/trae/) | AI IDE with a free plan (one-time usage allowance); paid plans start at $8/month. | Free: one-time usage allowance that does not reset monthly | 未说明 | 2026-12-16 |
+| [v0 by Vercel](https://awesome-free-ai.yanstd.dev/s/v0/) | AI UI and app generator with a free plan capped at 7 messages a day. | 7 messages/day on the Free plan | 未说明 | 2026-12-16 |
+| [Warp](https://awesome-free-ai.yanstd.dev/s/warp/) | Agentic terminal with a free Start plan at $0/month plus pay-as-you-go usage. | 未公布 | 未说明 | 2026-12-16 |
+| [Windsurf Free](https://awesome-free-ai.yanstd.dev/s/windsurf-free/) | Free plan with a light quota to code with agents and unlimited Tab completions. | Light quota to code with agents; limited model availability; unlimited inline edits and Tab | 未说明 | 2026-12-16 |
+| [A7s Builder](https://awesome-free-ai.yanstd.dev/s/a7s-builder/) | MIT 开源全栈 AI 应用生成器与 Cloudflare Workers SaaS 脚手架，搭配自有编程智能体与模型密钥免费使用。 | 未公布 |  | 尚未 |
+| [Mel](https://awesome-free-ai.yanstd.dev/s/mel/) | Agentic terminal for Mac, Windows and Linux, free forever, with the AI agent on your own provider key. | 1 parallel agent, 3 images per message, 30-day cross-session memory | 无需银行卡 | 尚未 |
 
 <a id="image"></a>
 
 ## 图像生成
 
-通过浏览器、API 或本地 GPU 免费生成和编辑图像。 14 项服务，13 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/image/).
+通过浏览器、API 或本地 GPU 免费生成和编辑图像。 18 项服务，16 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
-| [Adobe Firefly](https://yanstd888.github.io/awesome-free-ai/s/adobe-firefly/) | Free daily generations plus paid credit plans; designed for commercially safe output. | Free daily generations; amount not published | 未说明 | 2026-12-16 |
-| [Canva AI image tools](https://yanstd888.github.io/awesome-free-ai/s/canva-ai/) | Free AI image generation in Canva's web editor; a Canva account is required. | 未公布 | 未说明 | 2026-12-16 |
-| [ChatGPT images](https://yanstd888.github.io/awesome-free-ai/s/chatgpt-images/) | Free ChatGPT plan includes limited image creation. | Limited image creation | 未说明 | 2026-12-16 |
-| [ComfyUI](https://yanstd888.github.io/awesome-free-ai/s/comfyui/) | Node-based UI to run image and video models locally. | 未公布 |  | 2026-12-16 |
-| [Craiyon](https://yanstd888.github.io/awesome-free-ai/s/craiyon/) | No-signup image generator with a free, watermarked tier and paid plans. | Free images with a watermark; paid plans add credits | 无需注册 | 2026-12-16 |
-| [Dreamina image](https://yanstd888.github.io/awesome-free-ai/s/dreamina-image/) | Daily free credits for image generation in CapCut's Dreamina. | Free daily credits | 未说明 | 2026-12-16 |
-| [FLUX open models](https://yanstd888.github.io/awesome-free-ai/s/flux-open/) | Open-weight image models to run locally; check each model's license. | 未公布 |  | 2026-12-16 |
-| [Gemini image generation](https://yanstd888.github.io/awesome-free-ai/s/gemini-image/) | 在免费 Gemini 应用中生成和编辑图像。 | Up to four images with a single prompt | 未说明 | 2026-12-16 |
-| [Krea](https://yanstd888.github.io/awesome-free-ai/s/krea-image/) | Image generation with a free signup tier; limits are not published. | Not published | 未说明 | 2026-12-16 |
-| [Leonardo.Ai](https://yanstd888.github.io/awesome-free-ai/s/leonardo/) | Image and video generation with a free plan of 150 daily generations. | 150 generations per day on the Free plan | 未说明 | 2026-12-16 |
-| [Microsoft Designer / Bing Image Creator](https://yanstd888.github.io/awesome-free-ai/s/microsoft-designer/) | Free image generation with a Microsoft account. | Not published; subscription may be required for frequent use | 未说明 | 2026-12-16 |
-| [Pollinations (image)](https://yanstd888.github.io/awesome-free-ai/s/pollinations-image/) | Open-source image generation API with free models and daily limits. | Zero-price models: 20 requests/min, 2,000 requests per rolling 24 hours | 未说明 | 2026-12-16 |
-| [Z-Image](https://yanstd888.github.io/awesome-free-ai/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | 未公布 |  | 2026-12-16 |
-| [Perchance AI image generator](https://yanstd888.github.io/awesome-free-ai/s/perchance/) | No-signup image generator built on Stable Diffusion variants. | 未公布 | 未说明 | 尚未 |
+| [Adobe Firefly](https://awesome-free-ai.yanstd.dev/s/adobe-firefly/) | Free daily generations plus paid credit plans; designed for commercially safe output. | Free daily generations; amount not published | 未说明 | 2026-12-16 |
+| [Canva AI image tools](https://awesome-free-ai.yanstd.dev/s/canva-ai/) | Free AI image generation in Canva's web editor; a Canva account is required. | 未公布 | 未说明 | 2026-12-16 |
+| [ChatGPT images](https://awesome-free-ai.yanstd.dev/s/chatgpt-images/) | Free ChatGPT plan includes limited image creation. | Limited image creation | 未说明 | 2026-12-16 |
+| [ComfyUI](https://awesome-free-ai.yanstd.dev/s/comfyui/) | Node-based UI to run image and video models locally. | 未公布 |  | 2026-12-16 |
+| [Craiyon](https://awesome-free-ai.yanstd.dev/s/craiyon/) | No-signup image generator with a free, watermarked tier and paid plans. | Free images with a watermark; paid plans add credits | 无需注册 | 2026-12-16 |
+| [Dreamina image](https://awesome-free-ai.yanstd.dev/s/dreamina-image/) | Daily free credits for image generation in CapCut's Dreamina. | Free daily credits | 未说明 | 2026-12-16 |
+| [FLUX open models](https://awesome-free-ai.yanstd.dev/s/flux-open/) | Open-weight image models to run locally; check each model's license. | 未公布 |  | 2026-12-16 |
+| [Krea](https://awesome-free-ai.yanstd.dev/s/krea-image/) | Image generation with a free signup tier; limits are not published. | Not published | 未说明 | 2026-12-16 |
+| [Leonardo.Ai](https://awesome-free-ai.yanstd.dev/s/leonardo/) | Image and video generation with a free plan of 150 daily generations. | 150 generations per day on the Free plan | 未说明 | 2026-12-16 |
+| [Microsoft Designer / Bing Image Creator](https://awesome-free-ai.yanstd.dev/s/microsoft-designer/) | Free image generation with a Microsoft account. | Not published; subscription may be required for frequent use | 未说明 | 2026-12-16 |
+| [Perchance AI image generator](https://awesome-free-ai.yanstd.dev/s/perchance/) | No-login AI image generator with no daily credit limits. | Unlimited images; no daily credit limits or restrictions | 无需注册 | 2026-12-17 |
+| [Photoroom API](https://awesome-free-ai.yanstd.dev/s/photoroom-api/) | 1,000 free sandbox calls per month on the Image Editing API; output is watermarked. | 1,000 sandbox calls/month on Image Editing API; output watermarked | 无需银行卡 | 2026-12-18 |
+| [Pollinations (image)](https://awesome-free-ai.yanstd.dev/s/pollinations-image/) | Open-source image generation API with free models and daily limits. | Zero-price models: 20 requests/min, 2,000 requests per rolling 24 hours | 未说明 | 2026-12-16 |
+| [Runware](https://awesome-free-ai.yanstd.dev/s/runware/) | New users with a business email get $2 in free credits to test the API. | $2 one-time credits for business-email signup | 未说明 | 2026-12-18 |
+| [Sightengine](https://awesome-free-ai.yanstd.dev/s/sightengine/) | Image and video moderation API with 2,000 free operations every month. | Free: 2,000 operations/month, max 500/day | 未说明 | 2026-12-19 |
+| [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | 未公布 |  | 2026-12-16 |
+| [Images Upscale](https://awesome-free-ai.yanstd.dev/s/images-upscale/) | 在线 AI 图片放大与修复工具，无需注册每日提供 2 个免费积分且无水印。 | 2 free credits per day (2x upscale = 1 credit, 4x upscale = 2 credits; up to 25 MB per file) | 无需注册 | 尚未 |
+| [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | 在免费 Gemini 应用中生成和编辑图像。 | Up to four images with a single prompt | 未说明 | 不可用 |
 
 <a id="video"></a>
 
 ## 视频生成
 
-每日或每月免费视频额度、一次性试用和开源模型。 12 项服务，12 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/video/).
+每日或每月免费视频额度、一次性试用和开源模型。 13 项服务，12 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/video/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
-| [Adobe Express](https://yanstd888.github.io/awesome-free-ai/s/adobe-express-video/) | AI video editing and generation in Adobe Express; the free plan includes limited AI credits. | Free plan: limited generative AI credits and assets; no credit card | 未说明 | 2026-12-16 |
-| [Dreamina video](https://yanstd888.github.io/awesome-free-ai/s/dreamina-video/) | Free daily credits for AI image and video generation; no upfront payment. | 未公布 | 未说明 | 2026-12-16 |
-| [Google Flow](https://yanstd888.github.io/awesome-free-ai/s/google-flow/) | Free of charge plan with a Google Account; paid Google AI subscriptions add features. | 未公布 | 未说明 | 2026-12-16 |
-| [Hailuo AI](https://yanstd888.github.io/awesome-free-ai/s/hailuo/) | AI video generator with new-user free credits and paid credit packs. | New-user free credits; amount not published | 未说明 | 2026-12-16 |
-| [Kling AI](https://yanstd888.github.io/awesome-free-ai/s/kling/) | AI video generator with 3 free uses per day; subscribers get extra daily credits. | 3 free uses per day; paid credits for more | 未说明 | 2026-12-16 |
-| [LTX-Video](https://yanstd888.github.io/awesome-free-ai/s/ltx-video/) | Open-weight real-time video generation model; free to run locally. | 未公布 |  | 2026-12-16 |
-| [Magic Hour Image-to-Video](https://yanstd888.github.io/awesome-free-ai/s/magic-hour/) | Guest image-to-video tool: free 3-second 480p clips with audio and a watermark, 3 generations per day. | 3-second 480p MP4 with audio and watermark; 3 free generations per day shared across video and audio tools | 无需注册 | 2026-12-16 |
-| [Pika](https://yanstd888.github.io/awesome-free-ai/s/pika/) | Free plan includes all models and no watermark; commercial license is paid-only. | Free plan: no watermark; no commercial license; no monthly credits listed | 未说明 | 2026-12-16 |
-| [PixVerse](https://yanstd888.github.io/awesome-free-ai/s/pixverse/) | Free daily video credits of 60 on sign-up and 30 each day. | 60 sign-up credits; 30 free credits/day; 540p with watermark | 未说明 | 2026-12-16 |
-| [Runway](https://yanstd888.github.io/awesome-free-ai/s/runway/) | One-time 125 free credits that do not expire; no credit card required. | 125 one-time credits | 无需银行卡 | 2026-12-16 |
-| [Vidu](https://yanstd888.github.io/awesome-free-ai/s/vidu/) | Free plan plus credit-based AI video generation. | Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec | 未说明 | 2026-12-16 |
-| [Wan 2.2](https://yanstd888.github.io/awesome-free-ai/s/wan-video/) | Open-weight video model; free to self-host on a capable GPU. | 未公布 |  | 2026-12-16 |
+| [Adobe Express](https://awesome-free-ai.yanstd.dev/s/adobe-express-video/) | AI video editing and generation in Adobe Express; the free plan includes limited AI credits. | Free plan: limited generative AI credits and assets; no credit card | 未说明 | 2026-12-16 |
+| [Dreamina video](https://awesome-free-ai.yanstd.dev/s/dreamina-video/) | Free daily credits for AI image and video generation; no upfront payment. | 未公布 | 未说明 | 2026-12-16 |
+| [Google Flow](https://awesome-free-ai.yanstd.dev/s/google-flow/) | Free of charge plan with a Google Account; paid Google AI subscriptions add features. | 未公布 | 未说明 | 2026-12-16 |
+| [Hailuo AI](https://awesome-free-ai.yanstd.dev/s/hailuo/) | AI video generator with new-user free credits and paid credit packs. | New-user free credits; amount not published | 未说明 | 2026-12-16 |
+| [Kling AI](https://awesome-free-ai.yanstd.dev/s/kling/) | AI video generator with 3 free uses per day; subscribers get extra daily credits. | 3 free uses per day; paid credits for more | 未说明 | 2026-12-16 |
+| [LTX-Video](https://awesome-free-ai.yanstd.dev/s/ltx-video/) | Open-weight real-time video generation model; free to run locally. | 未公布 |  | 2026-12-16 |
+| [Magic Hour Image-to-Video](https://awesome-free-ai.yanstd.dev/s/magic-hour/) | Guest image-to-video tool: free 3-second 480p clips with audio and a watermark, 3 generations per day. | 3-second 480p MP4 with audio and watermark; 3 free generations per day shared across video and audio tools | 无需注册 | 2026-12-16 |
+| [Pika](https://awesome-free-ai.yanstd.dev/s/pika/) | Free plan includes all models and no watermark; commercial license is paid-only. | Free plan: no watermark; no commercial license; no monthly credits listed | 未说明 | 2026-12-16 |
+| [PixVerse](https://awesome-free-ai.yanstd.dev/s/pixverse/) | Free daily video credits of 60 on sign-up and 30 each day. | 60 sign-up credits; 30 free credits/day; 540p with watermark | 未说明 | 2026-12-16 |
+| [Runway](https://awesome-free-ai.yanstd.dev/s/runway/) | One-time 125 free credits that do not expire; no credit card required. | 125 one-time credits | 无需银行卡 | 2026-12-16 |
+| [Vidu](https://awesome-free-ai.yanstd.dev/s/vidu/) | Free plan plus credit-based AI video generation. | Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec | 未说明 | 2026-12-16 |
+| [Wan 2.2](https://awesome-free-ai.yanstd.dev/s/wan-video/) | Open-weight video model; free to self-host on a capable GPU. | 未公布 |  | 2026-12-16 |
+| [Marly Studio](https://awesome-free-ai.yanstd.dev/s/marly-studio/) | Free AI video clipper for vertical Shorts from uploaded MP4s and supported public VOD links. | Guest 1h/week (3 jobs, 1 at a time); Google 3h/week (10 jobs, 2 at a time); guest jobs share weekly network cap | 无需注册 | 尚未 |
 
 <a id="audio"></a>
 
 ## 音频
 
-文本转语音、语音转文本、声音与音乐。 11 项服务，11 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/audio/).
+文本转语音、语音转文本、声音与音乐。 18 项服务，18 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
-| [Chatterbox TTS](https://yanstd888.github.io/awesome-free-ai/s/chatterbox/) | Open-source multilingual TTS with a low-latency Turbo variant. | 未公布 |  | 2026-12-16 |
-| [ElevenLabs](https://yanstd888.github.io/awesome-free-ai/s/elevenlabs/) | 每月免费额度，用于 TTS、STT、音效、声音设计和音乐；仅限个人使用。 | 10k credits/month | 未说明 | 2026-12-16 |
-| [faster-whisper](https://yanstd888.github.io/awesome-free-ai/s/faster-whisper/) | Faster Whisper transcription with CTranslate2. | 未公布 |  | 2026-12-16 |
-| [Fish Audio](https://yanstd888.github.io/awesome-free-ai/s/fish-audio/) | TTS and voice cloning with a free tier. | 8,000 credits/month (up to 7 minutes of generation) | 未说明 | 2026-12-16 |
-| [Google Flow Music](https://yanstd888.github.io/awesome-free-ai/s/google-flow-music/) | Free music generation with downloads and stems. | 未公布 | 未说明 | 2026-12-16 |
-| [NeuTTS](https://yanstd888.github.io/awesome-free-ai/s/neutts/) | On-device TTS with instant voice cloning, quantized for CPU. | 未公布 |  | 2026-12-16 |
-| [Orpheus TTS](https://yanstd888.github.io/awesome-free-ai/s/orpheus-tts/) | Open TTS with zero-shot voice cloning and emotion tags. | 未公布 |  | 2026-12-16 |
-| [Qwen3-TTS](https://yanstd888.github.io/awesome-free-ai/s/qwen3-tts/) | Open TTS with voice cloning and design across 10 languages. | 未公布 |  | 2026-12-16 |
-| [Suno](https://yanstd888.github.io/awesome-free-ai/s/suno/) | Daily free credits for full songs with vocals; downloads are capped and non-commercial. | 50 song credits/day | 未说明 | 2026-12-16 |
-| [TTSMaker](https://yanstd888.github.io/awesome-free-ai/s/ttsmaker/) | Free online text-to-speech tool with a weekly character allowance. | 20,000 characters per week; some voices are unlimited | 未说明 | 2026-12-16 |
-| [Whisper](https://yanstd888.github.io/awesome-free-ai/s/whisper/) | Open-source speech recognition model to run locally. | 未公布 |  | 2026-12-16 |
+| [AssemblyAI](https://awesome-free-ai.yanstd.dev/s/assemblyai/) | Speech-to-text and audio-intelligence API with a free trial, then pay-as-you-go. | Not published; free trial then pay-as-you-go | 未说明 | 2026-12-18 |
+| [Cartesia](https://awesome-free-ai.yanstd.dev/s/cartesia/) | Free plan includes 20K credits/month plus $1/month in prepaid agent credit. | 20K credits/month; $1 prepaid agent credit/month | 未说明 | 2026-12-18 |
+| [Chatterbox TTS](https://awesome-free-ai.yanstd.dev/s/chatterbox/) | Open-source multilingual TTS with a low-latency Turbo variant. | 未公布 |  | 2026-12-16 |
+| [Deepgram](https://awesome-free-ai.yanstd.dev/s/deepgram/) | New accounts get $200 in free credit with no card; the credit does not expire. | $200 one-time credit; no card; does not expire | 无需银行卡 | 2026-12-18 |
+| [ElevenLabs](https://awesome-free-ai.yanstd.dev/s/elevenlabs/) | 每月免费额度，用于 TTS、STT、音效、声音设计和音乐；仅限个人使用。 | 10k credits/month | 未说明 | 2026-12-16 |
+| [faster-whisper](https://awesome-free-ai.yanstd.dev/s/faster-whisper/) | Faster Whisper transcription with CTranslate2. | 未公布 |  | 2026-12-16 |
+| [Fish Audio](https://awesome-free-ai.yanstd.dev/s/fish-audio/) | TTS and voice cloning with a free tier. | 8,000 credits/month (up to 7 minutes of generation) | 未说明 | 2026-12-16 |
+| [Gladia](https://awesome-free-ai.yanstd.dev/s/gladia/) | New accounts start with EUR 50 in free transcription credits. | EUR 50 one-time credits | 未说明 | 2026-12-18 |
+| [Google Flow Music](https://awesome-free-ai.yanstd.dev/s/google-flow-music/) | Free music generation with downloads and stems. | 未公布 | 未说明 | 2026-12-16 |
+| [MiniMax Audio](https://awesome-free-ai.yanstd.dev/s/minimax-audio/) | AI audio and music studio with a free monthly gift of 10k credits and three voice slots. | Free: 10k credits/month (~12 min HD or ~33 songs), 3 voice slots; commercial use for free-period songs | 未说明 | 2026-12-19 |
+| [NeuTTS](https://awesome-free-ai.yanstd.dev/s/neutts/) | On-device TTS with instant voice cloning, quantized for CPU. | 未公布 |  | 2026-12-16 |
+| [Orpheus TTS](https://awesome-free-ai.yanstd.dev/s/orpheus-tts/) | Open TTS with zero-shot voice cloning and emotion tags. | 未公布 |  | 2026-12-16 |
+| [Qwen3-TTS](https://awesome-free-ai.yanstd.dev/s/qwen3-tts/) | Open TTS with voice cloning and design across 10 languages. | 未公布 |  | 2026-12-16 |
+| [Sarvam](https://awesome-free-ai.yanstd.dev/s/sarvam/) | Signup credits for Sarvam's speech and language APIs, then usage-based pricing. | INR 100 signup credits; then pay-as-you-go | 未说明 | 2026-12-19 |
+| [Speechmatics](https://awesome-free-ai.yanstd.dev/s/speechmatics/) | Sign-up includes $100 in speech-to-text credits; bonus credits last 12 months. | $100 in credits; sign-up bonus credits last 12 months | 未说明 | 2026-12-18 |
+| [Suno](https://awesome-free-ai.yanstd.dev/s/suno/) | Daily free credits for full songs with vocals; downloads are capped and non-commercial. | 50 song credits/day | 未说明 | 2026-12-16 |
+| [TTSMaker](https://awesome-free-ai.yanstd.dev/s/ttsmaker/) | Free online text-to-speech tool with a weekly character allowance. | 20,000 characters per week; some voices are unlimited | 未说明 | 2026-12-16 |
+| [Whisper](https://awesome-free-ai.yanstd.dev/s/whisper/) | Open-source speech recognition model to run locally. | 未公布 |  | 2026-12-16 |
 
 <a id="embeddings-rag"></a>
 
 ## 向量与 RAG
 
-向量嵌入、重排 API 与免费向量数据库。 10 项服务，10 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/embeddings-rag/).
+向量嵌入、重排 API 与免费向量数据库。 15 项服务，15 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/embeddings-rag/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
-| [Chroma](https://yanstd888.github.io/awesome-free-ai/s/chroma/) | Open-source embedding database to run locally. | 未公布 |  | 2026-12-16 |
-| [Gemini embeddings](https://yanstd888.github.io/awesome-free-ai/s/gemini-embedding/) | Embedding models included in the Gemini API free tier. | Free tier input free of charge; paid $0.15 per 1M tokens (Gemini Embedding) | 未说明 | 2026-12-16 |
-| [Jina AI Embeddings and Reranker](https://yanstd888.github.io/awesome-free-ai/s/jina-embeddings/) | Free token grant for new API keys across embeddings, reranker and reader. | 10M free tokens per new API key; non-commercial use only (CC-BY-NC) | 未说明 | 2026-12-16 |
-| [MongoDB Atlas Vector Search](https://yanstd888.github.io/awesome-free-ai/s/mongodb-atlas/) | Free cluster tier that includes vector search. | Free M0: 512 MB storage, 3 search or vector indexes | 未说明 | 2026-12-16 |
-| [Nomic Embed](https://yanstd888.github.io/awesome-free-ai/s/nomic-embed/) | Open-weight embedding models to run locally. | 未公布 |  | 2026-12-16 |
-| [Pinecone Starter](https://yanstd888.github.io/awesome-free-ai/s/pinecone/) | Free Starter plan for a serverless vector index. | Starter: 2 GB storage, 2M write units, 1M read units, 1 GB egress per month | 未说明 | 2026-12-16 |
-| [Qdrant Cloud](https://yanstd888.github.io/awesome-free-ai/s/qdrant-cloud/) | Free managed vector database cluster. | Free tier: 0.5 vCPU, 1 GB RAM, 4 GB disk, single node | 未说明 | 2026-12-16 |
-| [Supabase (pgvector)](https://yanstd888.github.io/awesome-free-ai/s/supabase-pgvector/) | Free Postgres project with the pgvector extension. | Free plan 500 MB database, 2 active projects; paused after 1 week of inactivity | 未说明 | 2026-12-16 |
-| [Voyage AI](https://yanstd888.github.io/awesome-free-ai/s/voyage-ai/) | Free token allowance on embedding and rerank models. | First 200M tokens free for voyage-4 family; 50M for voyage-finance-2 and voyage-law-2 | 未说明 | 2026-12-16 |
-| [Zilliz Cloud](https://yanstd888.github.io/awesome-free-ai/s/zilliz-cloud/) | Free managed Milvus tier. | Free: 5 GB storage, 2.5M vCUs per month, up to 5 collections | 未说明 | 2026-12-16 |
+| [Chroma](https://awesome-free-ai.yanstd.dev/s/chroma/) | Open-source embedding database to run locally. | 未公布 |  | 2026-12-16 |
+| [Gemini embeddings](https://awesome-free-ai.yanstd.dev/s/gemini-embedding/) | Embedding models included in the Gemini API free tier. | Free tier input free of charge; paid $0.15 per 1M tokens (Gemini Embedding) | 未说明 | 2026-12-16 |
+| [Jina AI Embeddings and Reranker](https://awesome-free-ai.yanstd.dev/s/jina-embeddings/) | Free token grant for new API keys across embeddings, reranker and reader. | 10M free tokens per new API key; non-commercial use only (CC-BY-NC) | 未说明 | 2026-12-16 |
+| [LlamaParse](https://awesome-free-ai.yanstd.dev/s/llama-parse/) | Document parsing API for RAG with 10,000 free credits every month on the free plan. | 10,000 free credits/month; then $1.25 per 1,000 purchased or auto-reloaded credits | 未说明 | 2026-12-19 |
+| [Mixedbread](https://awesome-free-ai.yanstd.dev/s/mixedbread/) | Starter plan includes $5 in one-time credits, three stores and no card requirement. | $5 one-time credits; 100 queries/min; 6,000 uploads/min; 3 stores; 3 users | 无需银行卡 | 2026-12-18 |
+| [MongoDB Atlas Vector Search](https://awesome-free-ai.yanstd.dev/s/mongodb-atlas/) | Free cluster tier that includes vector search. | Free M0: 512 MB storage, 3 search or vector indexes | 未说明 | 2026-12-16 |
+| [Nomic Embed](https://awesome-free-ai.yanstd.dev/s/nomic-embed/) | Open-weight embedding models to run locally. | 未公布 |  | 2026-12-16 |
+| [Pinecone Starter](https://awesome-free-ai.yanstd.dev/s/pinecone/) | Free Starter plan for a serverless vector index. | Starter: 2 GB storage, 2M write units, 1M read units, 1 GB egress per month | 未说明 | 2026-12-16 |
+| [Qdrant Cloud](https://awesome-free-ai.yanstd.dev/s/qdrant-cloud/) | Free managed vector database cluster. | Free tier: 0.5 vCPU, 1 GB RAM, 4 GB disk, single node | 未说明 | 2026-12-16 |
+| [Supabase (pgvector)](https://awesome-free-ai.yanstd.dev/s/supabase-pgvector/) | Free Postgres project with the pgvector extension. | Free plan 500 MB database, 2 active projects; paused after 1 week of inactivity | 未说明 | 2026-12-16 |
+| [Unstructured](https://awesome-free-ai.yanstd.dev/s/unstructured/) | Document ingestion API for RAG with a one-time $150 credit and no card required. | Personal: $150 one-time credit, no card; Team $0.01/page with no free credit | 无需银行卡 | 2026-12-19 |
+| [Upstash Vector](https://awesome-free-ai.yanstd.dev/s/upstash-vector/) | Free vector database with 10K daily query/update commands and one database. | 10K query/update per day; 1 free DB | 未说明 | 2026-12-18 |
+| [Voyage AI](https://awesome-free-ai.yanstd.dev/s/voyage-ai/) | Free token allowance on embedding and rerank models. | First 200M tokens free for voyage-4 family; 50M for voyage-finance-2 and voyage-law-2 | 未说明 | 2026-12-16 |
+| [Weaviate](https://awesome-free-ai.yanstd.dev/s/weaviate/) | Vector database sandbox with 100k objects, 1 GB memory and free embeddings queries. | Free sandbox: 1 DB, 100k objects, 1 GB memory, 10 GB disk; 2k embeddings/day, 1k Query Agent/mo | 无需银行卡 | 2026-12-19 |
+| [Zilliz Cloud](https://awesome-free-ai.yanstd.dev/s/zilliz-cloud/) | Free managed Milvus tier. | Free: 5 GB storage, 2.5M vCUs per month, up to 5 collections | 未说明 | 2026-12-16 |
 
 <a id="gpu-notebooks"></a>
 
 ## GPU 与笔记本
 
-运行自己代码的免费 GPU 时长。 6 项服务，5 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/gpu-notebooks/).
+运行自己代码的免费 GPU 时长。 6 项服务，6 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/gpu-notebooks/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
-| [Google Colab](https://yanstd888.github.io/awesome-free-ai/s/google-colab/) | Free notebooks with GPU access when available; usage limits are dynamic. | Not published; GPU access is dynamic and not guaranteed | 未说明 | 2026-12-16 |
-| [Hugging Face ZeroGPU Spaces](https://yanstd888.github.io/awesome-free-ai/s/hf-zerogpu/) | Short GPU bursts for inference demos in Spaces. | Free account: 5 minutes daily GPU quota; up to 2 ZeroGPU Spaces | 无需银行卡 | 2026-12-16 |
-| [Kaggle Notebooks](https://yanstd888.github.io/awesome-free-ai/s/kaggle-notebooks/) | 笔记本每周免费 GPU 配额；需要 Kaggle 账户。 | 30 GPU hours/week (quota resets weekly); 12 hours per session | 未说明 | 2026-12-16 |
-| [Lightning AI Studio](https://yanstd888.github.io/awesome-free-ai/s/lightning-ai/) | Free Studio with 4-hour restarts; GPUs are pay-as-you-go. | 1 free Studio with 4-hour restarts; 50GB storage; GPUs pay-as-you-go | 无需银行卡 | 2026-12-16 |
-| [Modal](https://yanstd888.github.io/awesome-free-ai/s/modal/) | Monthly free credits for serverless GPU compute. | $30/month free credits; 1 TiB/month free network egress | 未说明 | 2026-12-16 |
-| [Intel Tiber AI Cloud](https://yanstd888.github.io/awesome-free-ai/s/intel-tiber/) | Intel Tiber AI Cloud notebook service; availability could not be confirmed. | 未公布 | 未说明 | 尚未 |
+| [Google Colab](https://awesome-free-ai.yanstd.dev/s/google-colab/) | Free notebooks with GPU access when available; usage limits are dynamic. | Not published; GPU access is dynamic and not guaranteed | 未说明 | 2026-12-16 |
+| [HPC-AI](https://awesome-free-ai.yanstd.dev/s/hpc-ai/) | GPU cloud and model API with $5 in free credits for new accounts, no card required. | $5 free credits for new accounts; GPU and API pricing separate | 无需银行卡 | 2026-12-19 |
+| [Hugging Face ZeroGPU Spaces](https://awesome-free-ai.yanstd.dev/s/hf-zerogpu/) | Short GPU bursts for inference demos in Spaces. | Free account: 5 minutes daily GPU quota; up to 2 ZeroGPU Spaces | 无需银行卡 | 2026-12-16 |
+| [Kaggle Notebooks](https://awesome-free-ai.yanstd.dev/s/kaggle-notebooks/) | 笔记本每周免费 GPU 配额；需要 Kaggle 账户。 | 30 GPU hours/week (quota resets weekly); 12 hours per session | 未说明 | 2026-12-16 |
+| [Lightning AI Studio](https://awesome-free-ai.yanstd.dev/s/lightning-ai/) | Free Studio with 4-hour restarts; GPUs are pay-as-you-go. | 1 free Studio with 4-hour restarts; 50GB storage; GPUs pay-as-you-go | 无需银行卡 | 2026-12-16 |
+| [Modal](https://awesome-free-ai.yanstd.dev/s/modal/) | Monthly free credits for serverless GPU compute. | $30/month included compute on Starter; volumes up to 1 TiB free | 未说明 | 2026-12-19 |
 
 <a id="credits"></a>
 
 ## 赠金计划
 
-面向学生和初创公司的赠金，需满足资格。 6 项服务，6 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/credits/).
+面向学生和初创公司的赠金，需满足资格。 7 项服务，7 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/credits/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
-| [AWS Activate](https://yanstd888.github.io/awesome-free-ai/s/aws-activate/) | AWS credits for eligible startups. | Up to $200,000 in AWS Activate Credits | 未说明 | 2026-12-16 |
-| [Cloudflare for Startups](https://yanstd888.github.io/awesome-free-ai/s/cloudflare-startups/) | Cloudflare credits for eligible startups. | Up to $350,000 in credits | 未说明 | 2026-12-16 |
-| [GitHub Student Developer Pack](https://yanstd888.github.io/awesome-free-ai/s/github-student-pack/) | Free developer tools for verified students, including Copilot access. | Not published as one figure; partner offers vary | 未说明 | 2026-12-16 |
-| [Google for Startups Cloud Program](https://yanstd888.github.io/awesome-free-ai/s/google-for-startups-cloud/) | Cloud and AI credits for eligible startups. | Up to $350,000 in Cloud credits over two years | 未说明 | 2026-12-16 |
-| [Microsoft for Startups](https://yanstd888.github.io/awesome-free-ai/s/microsoft-for-startups/) | Azure credits and tools for eligible startups. | Up to $150K USD in Startup credits | 未说明 | 2026-12-16 |
-| [NVIDIA Inception](https://yanstd888.github.io/awesome-free-ai/s/nvidia-inception/) | Free startup program with technical and partner benefits. | Not published | 未说明 | 2026-12-16 |
+| [AWS Activate](https://awesome-free-ai.yanstd.dev/s/aws-activate/) | AWS credits for eligible startups. | Up to $200,000 in AWS Activate Credits | Eligibility review | 2026-12-16 |
+| [Cloudflare for Startups](https://awesome-free-ai.yanstd.dev/s/cloudflare-startups/) | Cloudflare credits for eligible startups. | Up to $350,000 in credits | Eligibility review | 2026-12-16 |
+| [GitHub Student Developer Pack](https://awesome-free-ai.yanstd.dev/s/github-student-pack/) | Free developer tools for verified students, including Copilot access. | Not published as one figure; partner offers vary | Verified student status | 2026-12-16 |
+| [Google for Startups Cloud Program](https://awesome-free-ai.yanstd.dev/s/google-for-startups-cloud/) | Cloud and AI credits for eligible startups. | Up to $350,000 in Cloud credits over two years | Eligibility review | 2026-12-16 |
+| [Microsoft for Startups](https://awesome-free-ai.yanstd.dev/s/microsoft-for-startups/) | Azure credits and tools for eligible startups. | Up to $150K USD in Startup credits | Eligibility review | 2026-12-16 |
+| [NVIDIA Inception](https://awesome-free-ai.yanstd.dev/s/nvidia-inception/) | Free startup program with technical and partner benefits. | Not published | Eligibility review | 2026-12-16 |
+| [Oracle Cloud Infrastructure](https://awesome-free-ai.yanstd.dev/s/oracle-cloud/) | Trial credits and Always Free cloud resources for Oracle Cloud Infrastructure. | $300 credits for 30 days; Always Free resources never expire | Most users need a mobile phone number and a credit card | 2026-12-19 |
 
 <a id="local"></a>
 
 ## 本地运行模型
 
-在本机运行开源模型的免费工具。 10 项服务，10 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/local/).
+在本机运行开源模型的免费工具。 11 项服务，11 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/local/).
 
 | 服务 | 免费内容 | 许可证 | 核验 |
 | --- | --- | --- | --- |
-| [AnythingLLM](https://yanstd888.github.io/awesome-free-ai/s/anythingllm/) | All-in-one desktop app for chatting with documents and models. | MIT | 2026-12-16 |
-| [Jan](https://yanstd888.github.io/awesome-free-ai/s/jan/) | Open-source offline ChatGPT alternative. | Apache-2.0 | 2026-12-16 |
-| [KoboldCpp](https://yanstd888.github.io/awesome-free-ai/s/koboldcpp/) | Single-file local runner for GGUF models with a writing UI. | AGPL-3.0 | 2026-12-16 |
-| [LibreChat](https://yanstd888.github.io/awesome-free-ai/s/librechat/) | Open-source multi-provider chat UI with RAG and agents. | MIT | 2026-12-16 |
-| [llama.cpp](https://yanstd888.github.io/awesome-free-ai/s/llama-cpp/) | C/C++ inference for GGUF models on CPU and GPU. | MIT | 2026-12-16 |
-| [llamafile](https://yanstd888.github.io/awesome-free-ai/s/llamafile/) | Run a model as a single executable file. | Apache-2.0 | 2026-12-16 |
-| [LM Studio](https://yanstd888.github.io/awesome-free-ai/s/lm-studio/) | Desktop app to discover, download and run local models; the Free plan also includes the Bionic Agent. | Proprietary (free) | 2026-12-16 |
-| [Ollama](https://yanstd888.github.io/awesome-free-ai/s/ollama/) | Run open models locally with one command; the $0 plan allows 3 concurrent requests. | MIT | 2026-12-16 |
-| [Open WebUI](https://yanstd888.github.io/awesome-free-ai/s/open-webui/) | Self-hosted chat UI for Ollama and OpenAI-compatible backends. | Open WebUI License | 2026-12-16 |
-| [vLLM](https://yanstd888.github.io/awesome-free-ai/s/vllm/) | High-throughput serving engine for open models. | Apache-2.0 | 2026-12-16 |
+| [AnythingLLM](https://awesome-free-ai.yanstd.dev/s/anythingllm/) | All-in-one desktop app for chatting with documents and models. | MIT | 2026-12-16 |
+| [GPT4All](https://awesome-free-ai.yanstd.dev/s/gpt4all/) | Open-source desktop app for running local LLMs offline, with no API key or GPU required. | MIT | 2026-12-19 |
+| [Jan](https://awesome-free-ai.yanstd.dev/s/jan/) | Open-source offline ChatGPT alternative. | Apache-2.0 | 2026-12-16 |
+| [KoboldCpp](https://awesome-free-ai.yanstd.dev/s/koboldcpp/) | Single-file local runner for GGUF models with a writing UI. | AGPL-3.0 | 2026-12-16 |
+| [LibreChat](https://awesome-free-ai.yanstd.dev/s/librechat/) | Open-source multi-provider chat UI with RAG and agents. | MIT | 2026-12-16 |
+| [llama.cpp](https://awesome-free-ai.yanstd.dev/s/llama-cpp/) | C/C++ inference for GGUF models on CPU and GPU. | MIT | 2026-12-16 |
+| [llamafile](https://awesome-free-ai.yanstd.dev/s/llamafile/) | Run a model as a single executable file. | Apache-2.0 | 2026-12-16 |
+| [LM Studio](https://awesome-free-ai.yanstd.dev/s/lm-studio/) | Desktop app to discover, download and run local models; the Free plan also includes the Bionic Agent. | Proprietary (free) | 2026-12-16 |
+| [Ollama](https://awesome-free-ai.yanstd.dev/s/ollama/) | Run open models locally with one command; the $0 plan allows 3 concurrent requests. | MIT | 2026-12-16 |
+| [Open WebUI](https://awesome-free-ai.yanstd.dev/s/open-webui/) | Self-hosted chat UI for Ollama and OpenAI-compatible backends. | Open WebUI License | 2026-12-16 |
+| [vLLM](https://awesome-free-ai.yanstd.dev/s/vllm/) | High-throughput serving engine for open models. | Apache-2.0 | 2026-12-16 |
 
 <a id="agents"></a>
 
 ## 智能体与自动化
 
-用于构建智能体和 AI 工作流的开源工具。 6 项服务，6 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/agents/).
+用于构建智能体和 AI 工作流的开源工具。 19 项服务，18 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | 服务 | 免费内容 | 许可证 | 核验 |
 | --- | --- | --- | --- |
-| [Activepieces](https://yanstd888.github.io/awesome-free-ai/s/activepieces/) | Open-source automation with AI agents and MCP support. | MIT (community edition) | 2026-12-16 |
-| [Browser Use](https://yanstd888.github.io/awesome-free-ai/s/browser-use/) | Open-source library that lets AI agents control a browser. | MIT | 2026-12-16 |
-| [CrewAI](https://yanstd888.github.io/awesome-free-ai/s/crewai/) | Framework for multi-agent orchestration. | MIT | 2026-12-16 |
-| [Dify](https://yanstd888.github.io/awesome-free-ai/s/dify/) | Open-source LLM app and agent builder; free to self-host. | Dify Open Source License | 2026-12-16 |
-| [Langflow](https://yanstd888.github.io/awesome-free-ai/s/langflow/) | Visual builder for agents and RAG apps. | MIT | 2026-12-16 |
-| [n8n](https://yanstd888.github.io/awesome-free-ai/s/n8n/) | Workflow automation with AI nodes; free to self-host. | Sustainable Use License | 2026-12-16 |
+| [Activepieces](https://awesome-free-ai.yanstd.dev/s/activepieces/) | Open-source automation with AI agents and MCP support. | MIT (community edition) | 2026-12-16 |
+| [Apify](https://awesome-free-ai.yanstd.dev/s/apify/) | Free plan includes $5 of usage each month with no credit card required. |  | 2026-12-18 |
+| [Brave Search API](https://awesome-free-ai.yanstd.dev/s/brave-search-api/) | Up to $20 in free search-API calls every month, on prepaid credits with no subscription. |  | 2026-12-18 |
+| [Browser Use](https://awesome-free-ai.yanstd.dev/s/browser-use/) | Open-source library that lets AI agents control a browser. | MIT | 2026-12-16 |
+| [Browserbase](https://awesome-free-ai.yanstd.dev/s/browserbase/) | Free plan includes three concurrent browsers, one browser hour and 1,000 search plus 1,000 fetch calls. |  | 2026-12-18 |
+| [CrewAI](https://awesome-free-ai.yanstd.dev/s/crewai/) | Framework for multi-agent orchestration. | MIT | 2026-12-16 |
+| [Dify](https://awesome-free-ai.yanstd.dev/s/dify/) | Open-source LLM app and agent builder; free to self-host. | Dify Open Source License | 2026-12-16 |
+| [Exa](https://awesome-free-ai.yanstd.dev/s/exa/) | Free Starter plan gives $10 in credits each month plus a one-time $10 bonus. |  | 2026-12-18 |
+| [Firecrawl](https://awesome-free-ai.yanstd.dev/s/firecrawl/) | Free plan scrapes 1,000 pages or runs 500 searches per month with two concurrent requests. |  | 2026-12-18 |
+| [Langflow](https://awesome-free-ai.yanstd.dev/s/langflow/) | Visual builder for agents and RAG apps. | MIT | 2026-12-16 |
+| [Linkup](https://awesome-free-ai.yanstd.dev/s/linkup/) | 4,000 free search queries for new users. |  | 2026-12-18 |
+| [n8n](https://awesome-free-ai.yanstd.dev/s/n8n/) | Workflow automation with AI nodes; free to self-host. | Sustainable Use License | 2026-12-16 |
+| [OCR.Space](https://awesome-free-ai.yanstd.dev/s/ocr-space/) | Free OCR API key with 500 requests per day per IP address. |  | 2026-12-18 |
+| [Parallel AI](https://awesome-free-ai.yanstd.dev/s/parallel-ai/) | Free web search through Parallel's MCP server, with no account needed. |  | 2026-12-18 |
+| [SerpApi](https://awesome-free-ai.yanstd.dev/s/serpapi/) | Search engine results API with a free plan of 250 searches per month. |  | 2026-12-19 |
+| [Tavily](https://awesome-free-ai.yanstd.dev/s/tavily/) | Free Researcher plan includes 1,000 API credits per month with no credit card. |  | 2026-12-18 |
+| [WebScraping.AI](https://awesome-free-ai.yanstd.dev/s/webscraping-ai/) | Web scraping API with 2,000 free API credits each month and proxy handling. |  | 2026-12-19 |
+| [Windmill](https://awesome-free-ai.yanstd.dev/s/windmill/) | Workflow automation platform with a $0 self-hosted plan and no execution cap. |  | 2026-12-19 |
+| [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | 尚未 |
 
 <a id="hosting"></a>
 
 ## 托管 AI 应用
 
-免费部署 AI 演示和小型应用的平台。 6 项服务，6 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/hosting/).
+免费部署 AI 演示和小型应用的平台。 6 项服务，6 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/hosting/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
-| [Cloudflare Workers](https://yanstd888.github.io/awesome-free-ai/s/cloudflare-workers/) | Free serverless tier that pairs with Workers AI. | 100,000 requests/day, 10 ms CPU time per request | 未说明 | 2026-12-16 |
-| [Deno Deploy](https://yanstd888.github.io/awesome-free-ai/s/deno-deploy/) | Free tier for edge JavaScript and TypeScript apps. | Free: 1M requests, 20 GiB egress, 10 hr Active CPU, 150 GiB-hr memory per month | 未说明 | 2026-12-16 |
-| [Hugging Face Spaces](https://yanstd888.github.io/awesome-free-ai/s/hf-spaces/) | Free hosting for static Spaces and up to 2 Gradio Spaces on ZeroGPU. | Static Spaces free; free accounts up to 2 Gradio Spaces on ZeroGPU; CPU Basic 2 vCPU / 16 GB free | 未说明 | 2026-12-16 |
-| [Netlify Free](https://yanstd888.github.io/awesome-free-ai/s/netlify-free/) | Free plan for static sites and serverless functions. | 300 credits per month on the Free plan | 未说明 | 2026-12-16 |
-| [Streamlit Community Cloud](https://yanstd888.github.io/awesome-free-ai/s/streamlit-cloud/) | Free hosting for public Streamlit apps. | Memory 690MB-2.7GB, up to 2 CPU cores, 50GB storage; apps sleep after 12h without traffic | 未说明 | 2026-12-16 |
-| [Vercel Hobby](https://yanstd888.github.io/awesome-free-ai/s/vercel-hobby/) | Free Hobby plan for personal projects with monthly included transfer, requests and compute. | Hobby: 100 GB fast data transfer, 1M CDN requests, 1M function invocations, 4 CPU-hrs per month | 未说明 | 2026-12-16 |
+| [Cloudflare Workers](https://awesome-free-ai.yanstd.dev/s/cloudflare-workers/) | Free serverless tier that pairs with Workers AI. | 100,000 requests/day, 10 ms CPU time per request | 未说明 | 2026-12-16 |
+| [Deno Deploy](https://awesome-free-ai.yanstd.dev/s/deno-deploy/) | Free tier for edge JavaScript and TypeScript apps. | Free: 1M requests, 20 GiB egress, 10 hr Active CPU, 150 GiB-hr memory per month | 未说明 | 2026-12-16 |
+| [Hugging Face Spaces](https://awesome-free-ai.yanstd.dev/s/hf-spaces/) | Free hosting for static Spaces and up to 2 Gradio Spaces on ZeroGPU. | Static Spaces free; free accounts up to 2 Gradio Spaces on ZeroGPU; CPU Basic 2 vCPU / 16 GB free | 未说明 | 2026-12-16 |
+| [Netlify Free](https://awesome-free-ai.yanstd.dev/s/netlify-free/) | Free plan for static sites and serverless functions. | 300 credits per month on the Free plan | 未说明 | 2026-12-16 |
+| [Streamlit Community Cloud](https://awesome-free-ai.yanstd.dev/s/streamlit-cloud/) | Free hosting for public Streamlit apps. | Memory 690MB-2.7GB, up to 2 CPU cores, 50GB storage; apps sleep after 12h without traffic | 未说明 | 2026-12-16 |
+| [Vercel Hobby](https://awesome-free-ai.yanstd.dev/s/vercel-hobby/) | Free Hobby plan for personal projects with monthly included transfer, requests and compute. | Hobby: 100 GB fast data transfer, 1M CDN requests, 1M function invocations, 4 CPU-hrs per month | 未说明 | 2026-12-16 |
 
 <a id="gateways"></a>
 
 ## 网关与路由
 
-将多个免费额度合并到一个端点的开源工具，按字母排序。 6 项服务，6 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/gateways/).
+将多个免费额度合并到一个端点的开源工具，按字母排序。 7 项服务，7 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/gateways/).
 
 | 服务 | 免费内容 | 许可证 | 核验 |
 | --- | --- | --- | --- |
-| [9RouterX](https://yanstd888.github.io/awesome-free-ai/s/9routerx/) （维护者项目） | Single Go binary AI gateway with 3-tier failover and a built-in free model catalog. | MIT | 2026-12-16 |
-| [Bifrost](https://yanstd888.github.io/awesome-free-ai/s/bifrost/) | High-performance open-source LLM gateway. | Apache-2.0 | 2026-12-16 |
-| [FreeLLMAPI](https://yanstd888.github.io/awesome-free-ai/s/freellmapi/) | Proxy that stacks free LLM tiers behind one OpenAI-compatible endpoint. | MIT | 2026-12-16 |
-| [LiteLLM](https://yanstd888.github.io/awesome-free-ai/s/litellm/) | Python proxy and SDK unifying 100+ LLM APIs. | MIT | 2026-12-16 |
-| [OmniRoute](https://yanstd888.github.io/awesome-free-ai/s/omniroute/) | Full-stack AI gateway with a large provider catalog, many of them free. | MIT | 2026-12-16 |
-| [Portkey AI Gateway](https://yanstd888.github.io/awesome-free-ai/s/portkey-gateway/) | Open-source routing and guardrails gateway. | MIT | 2026-12-16 |
+| [9RouterX](https://awesome-free-ai.yanstd.dev/s/9routerx/) （维护者项目） | Single Go binary AI gateway with 3-tier failover and a built-in free model catalog. | MIT | 2026-12-16 |
+| [Bifrost](https://awesome-free-ai.yanstd.dev/s/bifrost/) | High-performance open-source LLM gateway. | Apache-2.0 | 2026-12-16 |
+| [Experiential Labs](https://awesome-free-ai.yanstd.dev/s/experiential-labs/) | AI model gateway with a $0 plan giving 1M tokens a day, request logs and log storage. |  | 2026-12-19 |
+| [FreeLLMAPI](https://awesome-free-ai.yanstd.dev/s/freellmapi/) | Proxy that stacks free LLM tiers behind one OpenAI-compatible endpoint. | MIT | 2026-12-16 |
+| [LiteLLM](https://awesome-free-ai.yanstd.dev/s/litellm/) | Python proxy and SDK unifying 100+ LLM APIs. | MIT | 2026-12-16 |
+| [OmniRoute](https://awesome-free-ai.yanstd.dev/s/omniroute/) | Full-stack AI gateway with a large provider catalog, many of them free. | MIT | 2026-12-16 |
+| [Portkey AI Gateway](https://awesome-free-ai.yanstd.dev/s/portkey-gateway/) | Open-source routing and guardrails gateway. | MIT | 2026-12-16 |
 
 <a id="graveyard"></a>
 
@@ -375,6 +473,7 @@ npm install -g 9routerx && 9routerx
 | Hugging Face Inference Providers (free monthly credits) | Free accounts no longer get monthly inference credits; credits must be purchased or upgrade to PRO. [source](https://huggingface.co/docs/inference-providers/pricing) |  |
 | Hyperbolic free tier | Free inference removed; the $1 phone-verification credit is only usable after funding $5. [source](https://hyperbolic.ai/docs/changelog) | 2026-11-25 |
 | Mistral La Plateforme Experiment plan | No free API tokens; Free mode covers Vibe and Studio only and API requests fail with HTTP 402. [source](https://docs.mistral.ai/admin/billing-usage/usage-limits) |  |
+| Intel Tiber AI Cloud | ai.cloud.intel.com no longer resolves; cloud.intel.com shows no free-tier or credit terms. [source](https://cloud.intel.com) |  |
 
 ## 参与贡献
 
@@ -402,4 +501,4 @@ npm install -g 9routerx && 9routerx
 
 数据：[CC0-1.0](data/LICENSE)。代码：[MIT](LICENSE)。
 
-<sub>更新于: 2026-12-16</sub>
+<sub>更新于: 2026-12-20</sub>

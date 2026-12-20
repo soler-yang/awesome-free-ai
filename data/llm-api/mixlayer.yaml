@@ -1,0 +1,30 @@
+id: mixlayer
+name: Mixlayer
+category: llm-api
+url: https://mixlayer.com/
+summary: Free model access without prepaid credit; paid models draw from account credit.
+summary_i18n:
+  id: Akses model gratis tanpa saldo prabayar; model berbayar memakai kredit akun.
+free_type: permanent
+limits: Not published; free models need no prepaid credit
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+affiliation: none
+tos: ok
+notes: Exact free-model list and rate limits are not published on the credits-and-limits page.
+watch:
+  url: https://docs.mixlayer.com/credits-and-limits
+  contains:
+  - Free models do not require prepaid credit.
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://docs.mixlayer.com/credits-and-limits
+  quote: Free models do not require prepaid credit.
+  checked: '2026-12-18'

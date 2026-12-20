@@ -1,0 +1,30 @@
+id: deepgram
+name: Deepgram
+category: audio
+url: https://deepgram.com/
+summary: New accounts get $200 in free credit with no card; the credit does not expire.
+summary_i18n:
+  id: Akun baru dapat kredit $200 tanpa kartu; kredit tidak kedaluwarsa.
+free_type: trial
+limits: $200 one-time credit; no card; does not expire
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+affiliation: none
+tos: ok
+notes: One-time trial credit, then pay-as-you-go. The credit does not expire.
+watch:
+  url: https://deepgram.com/pricing
+  contains:
+  - Free $200 credit
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://deepgram.com/pricing
+  quote: Free $200 credit
+  checked: '2026-12-18'

@@ -1,0 +1,35 @@
+id: freeinference
+name: FreeInference
+category: llm-api
+url: https://freeinference.org/
+summary: OpenAI- and Anthropic-compatible API free for research and education, no card required.
+summary_i18n:
+  id: API kompatibel OpenAI/Anthropic gratis untuk riset dan edukasi, tanpa kartu.
+free_type: permanent
+limits: Not published; generous quota for research and prototyping
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://freeinference.org/v1
+  keyless: false
+  models_endpoint_public: false
+affiliation: none
+tos: caution
+notes: Free for research and education. Commercial use is not confirmed; quota is not published.
+watch:
+  url: https://freeinference.org/
+  contains:
+  - free for the research community
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://freeinference.org/
+  quote: free for the research community
+  checked: '2026-12-18'

@@ -1,0 +1,30 @@
+id: sensenova
+name: SenseNova
+category: llm-api
+url: https://www.sensenova.cn/
+summary: SenseNova's public beta is free, with 6.9 Flash and U1.6 Lite on the Free plan.
+summary_i18n:
+  id: 'Beta publik SenseNova gratis: 6.9 Flash dan U1.6 Lite di paket Free.'
+free_type: trial
+limits: 'Free plan: 6.9 Flash + U1.6 Lite; CNY 0 during public beta'
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+affiliation: none
+tos: caution
+notes: Public beta is free; paid tiers are announced as coming. Beta access and quotas can change.
+watch:
+  url: https://www.sensenova.cn/token-plan
+  contains:
+  - 公测期完全免费开放
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://www.sensenova.cn/token-plan
+  quote: 公测期完全免费开放
+  checked: '2026-12-18'

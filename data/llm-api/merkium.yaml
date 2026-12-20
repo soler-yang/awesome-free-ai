@@ -1,0 +1,35 @@
+id: merkium
+name: Merkium
+category: llm-api
+url: https://www.merkium.nl/
+summary: Charon and Neptune are free; no credit card or billing step required.
+summary_i18n:
+  id: Charon dan Neptune gratis; tanpa kartu kredit atau langkah billing.
+free_type: permanent
+limits: 30 requests/minute per API key; Charon and Neptune are free
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://chat.merkium.nl/api/v1
+  keyless: false
+  models_endpoint_public: false
+affiliation: none
+tos: ok
+notes: Only Charon and Neptune are free; Ceres and Proximus are paid. API keys are free from the console.
+watch:
+  url: https://www.merkium.nl/docs/pricing
+  contains:
+  - 30 requests per minute per API key
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://www.merkium.nl/docs/pricing
+  quote: Charon and Neptune are free.
+  checked: '2026-12-18'

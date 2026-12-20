@@ -1,0 +1,30 @@
+id: brave-search-api
+name: Brave Search API
+category: agents
+url: https://brave.com/search/api/
+summary: Up to $20 in free search-API calls every month, on prepaid credits with no subscription.
+summary_i18n:
+  id: Hingga $20 panggilan API pencarian gratis/bulan, dengan kredit prabayar tanpa langganan.
+free_type: credits
+limits: Up to $20 in free calls/month; prepaid credits, no subscription
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+affiliation: none
+tos: ok
+notes: Free calls are credited monthly. Paid usage is prepaid; exact per-query rates vary by endpoint.
+watch:
+  url: https://brave.com/search/api/
+  contains:
+  - Up to $20 in free calls every month
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://brave.com/search/api/
+  quote: Up to $20 in free calls every month
+  checked: '2026-12-18'

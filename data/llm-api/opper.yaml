@@ -1,0 +1,30 @@
+id: opper
+name: Opper
+category: llm-api
+url: https://opper.ai/
+summary: Free models in the Opper playground and API, with an API key and no credit card.
+summary_i18n:
+  id: Model gratis di playground dan API Opper; cukup API key, tanpa kartu kredit.
+free_type: permanent
+limits: Not published; free models available in playground and API
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+affiliation: none
+tos: ok
+notes: OpenAI-compatible gateway; exact free-model list and rate limits are not published.
+watch:
+  url: https://opper.ai/pricing
+  contains:
+  - free models work in the playground and the API
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://opper.ai/pricing
+  quote: you get an API key straight away and the free models work in the playground and the API
+  checked: '2026-12-18'

@@ -1,0 +1,35 @@
+id: llmtr
+name: LLMTR
+category: llm-api
+url: https://llmtr.com/
+summary: Turkish LLM gateway with a free model catalog; exact rate limits are not published.
+summary_i18n:
+  id: Gateway LLM Turki dengan katalog model gratis; batas tidak dipublikasikan.
+free_type: permanent
+limits: Not published; free models listed in the catalog
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://llmtr.com/v1
+  keyless: false
+  models_endpoint_public: false
+affiliation: none
+tos: caution
+notes: Limits are not published. Treat as best-effort; do not rely on it for production.
+watch:
+  url: https://llmtr.com/
+  contains:
+  - LLMTR AI Gateway
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://llmtr.com/
+  quote: Katalogdaki ücretsiz modelleri kredi harcamadan deneyebilirsiniz.
+  checked: '2026-12-18'

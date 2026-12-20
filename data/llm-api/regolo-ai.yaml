@@ -1,0 +1,31 @@
+id: regolo-ai
+name: Regolo.ai
+category: llm-api
+url: https://regolo.ai/
+signup_url: https://regolo.ai/signup
+summary: 30-day free trial with 1M tokens/day, all core models and no credit card.
+summary_i18n:
+  id: 'Trial gratis 30 hari: 1 juta token/hari, semua model core, tanpa kartu kredit.'
+free_type: trial
+limits: 30 days; 1M tokens/day; stricter rate limits; no card
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+affiliation: none
+tos: ok
+notes: Trial only. After 30 days the account moves to pay-as-you-go unless a plan is chosen.
+watch:
+  url: https://regolo.ai/pricing/
+  contains:
+  - 1M tokens per day
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://regolo.ai/pricing/
+  quote: 1M tokens per day
+  checked: '2026-12-18'
