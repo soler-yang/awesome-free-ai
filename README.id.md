@@ -303,7 +303,7 @@ Text-to-speech, speech-to-text, suara, dan musik. 19 layanan. 19 diverifikasi ma
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
 | [AssemblyAI](https://awesome-free-ai.yanstd.dev/s/assemblyai/) | API speech-to-text dan audio intelligence dengan trial gratis, lalu bayar sesuai pakai. | Not published; free trial then pay-as-you-go | belum diketahui | 2026-12-18 |
-| [Audio Visualizer Online — Local Audio Transcriber](https://awesome-free-ai.yanstd.dev/s/audio-visualizer-online-transcriber/) | Browser-local Whisper transcription to TXT, SRT, VTT and LRC; only optional Live Dictation uses the browser's speech service. | Not published; no file or minute cap stated | tanpa daftar | 2026-12-20 |
+| [Audio Visualizer Online — Local Audio Transcriber](https://awesome-free-ai.yanstd.dev/s/audio-visualizer-online-transcriber/) | Browser-local Whisper transcription to TXT, SRT, VTT and LRC; only optional Live Dictation uses the browser's speech service. | Not published | tanpa daftar | 2026-12-20 |
 | [Cartesia](https://awesome-free-ai.yanstd.dev/s/cartesia/) | Paket gratis: 20 ribu kredit/bulan plus kredit agen prabayar $1/bulan. | 20K credits/month; $1 prepaid agent credit/month | belum diketahui | 2026-12-18 |
 | [Chatterbox TTS](https://awesome-free-ai.yanstd.dev/s/chatterbox/) | Open-source multilingual TTS with a low-latency Turbo variant. | tidak dipublikasikan |  | 2026-12-16 |
 | [Deepgram](https://awesome-free-ai.yanstd.dev/s/deepgram/) | Akun baru dapat kredit $200 tanpa kartu; kredit tidak kedaluwarsa. | $200 one-time credit; no card; does not expire | tanpa kartu | 2026-12-18 |

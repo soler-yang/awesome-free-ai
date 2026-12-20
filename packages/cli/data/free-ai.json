@@ -7623,7 +7623,7 @@
       "url": "https://audiovisualizeronline.com/audio-transcriber",
       "summary": "Browser-local Whisper transcription to TXT, SRT, VTT and LRC; only optional Live Dictation uses the browser's speech service.",
       "free_type": "permanent",
-      "limits": "Not published; no file or minute cap stated",
+      "limits": "Not published",
       "access": [
         "web"
       ],

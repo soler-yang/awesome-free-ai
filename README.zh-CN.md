@@ -303,7 +303,7 @@ npm install -g 9routerx && 9routerx
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
 | [AssemblyAI](https://awesome-free-ai.yanstd.dev/s/assemblyai/) | Speech-to-text and audio-intelligence API with a free trial, then pay-as-you-go. | Not published; free trial then pay-as-you-go | 未说明 | 2026-12-18 |
-| [Audio Visualizer Online — Local Audio Transcriber](https://awesome-free-ai.yanstd.dev/s/audio-visualizer-online-transcriber/) | Browser-local Whisper transcription to TXT, SRT, VTT and LRC; only optional Live Dictation uses the browser's speech service. | Not published; no file or minute cap stated | 无需注册 | 2026-12-20 |
+| [Audio Visualizer Online — Local Audio Transcriber](https://awesome-free-ai.yanstd.dev/s/audio-visualizer-online-transcriber/) | Browser-local Whisper transcription to TXT, SRT, VTT and LRC; only optional Live Dictation uses the browser's speech service. | Not published | 无需注册 | 2026-12-20 |
 | [Cartesia](https://awesome-free-ai.yanstd.dev/s/cartesia/) | Free plan includes 20K credits/month plus $1/month in prepaid agent credit. | 20K credits/month; $1 prepaid agent credit/month | 未说明 | 2026-12-18 |
 | [Chatterbox TTS](https://awesome-free-ai.yanstd.dev/s/chatterbox/) | Open-source multilingual TTS with a low-latency Turbo variant. | 未公布 |  | 2026-12-16 |
 | [Deepgram](https://awesome-free-ai.yanstd.dev/s/deepgram/) | New accounts get $200 in free credit with no card; the credit does not expire. | $200 one-time credit; no card; does not expire | 无需银行卡 | 2026-12-18 |
