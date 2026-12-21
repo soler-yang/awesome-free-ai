@@ -1,0 +1,40 @@
+id: tattoo-stencil-online
+name: Tattoo Stencil Online
+category: image
+url: https://tattoostencilonline.com/
+signup_url: https://tattoostencilonline.com/account
+summary: Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design.
+free_type: credits
+limits: 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up
+access:
+  - web
+requires:
+  account: true
+  credit_card: false
+  phone: null
+tos: ok
+data_use: Local stencil tools stay in the browser; optional AI design uploads the reference image only after opt-in and expires temporary files in 24h.
+tags:
+  - image
+  - design
+  - local
+  - stencil
+affiliation: none
+notes: Maintainer disclosure — submitted by the tool author. Core local stencil tools run without an account; free sign-up adds 4 welcome credits for AI design and multi-page sleeve PDFs.
+watch:
+  url: https://tattoostencilonline.com/pricing
+  contains:
+    - 4 welcome credits
+    - without signing up
+status: unverified
+last_verified: null
+added: '2026-12-21'
+evidence:
+  - url: https://tattoostencilonline.com/pricing
+    quote: "Use unlimited free local stencil tools, lettering, all 124 templates, Virtual Skin Try-On, PNG and single-sheet 1:1 calibrated PDF exports in the Tattoo Stencil Studio without signing up. Sign in free for up to 4 welcome credits, cloud saves, and AI or multi-page sleeve tools."
+    note: Pricing page documenting zero-signup local tools and 4 free welcome credits on sign-up.
+    checked: '2026-12-21'
+  - url: https://tattoostencilonline.com/privacy
+    quote: "image decoding, shadow suppression, XDoG edge extraction, own-photo Virtual Skin Try-On, watermark-free PNG downloads, and single-page 1:1 calibrated PDF generation execute locally inside your browser's memory (HTML5 Canvas and Uint8Array) with no account required."
+    note: Privacy policy detailing browser-local processing vs optional opt-in AI upload.
+    checked: '2026-12-21'
